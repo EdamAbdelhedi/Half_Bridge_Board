@@ -588,7 +588,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 0 0)
+			(at 0 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -597,7 +597,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "positioning foot"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -608,7 +608,7 @@
 			)
 		)
 		(property "Footprint" "Footprints:CONN-TH_2LC000-739"
-			(at 0 0 0)
+			(at -0.762 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -619,7 +619,7 @@
 			)
 		)
 		(property "Datasheet" "https://item.szlcsc.com/datasheet/2LC000-739/58490592.html"
-			(at 0 0 0)
+			(at -0.762 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -641,7 +641,7 @@
 			)
 		)
 		(property "Manufacturer Part" "2LC000-739"
-			(at 0 0 0)
+			(at 0 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -652,7 +652,7 @@
 			)
 		)
 		(property "Manufacturer" "皇捷"
-			(at 0 0 0)
+			(at -0.762 7.112 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -663,7 +663,7 @@
 			)
 		)
 		(property "Supplier Part" "C54935091"
-			(at 0 0 0)
+			(at -0.508 10.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -674,7 +674,7 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 0 0 0)
+			(at 0.762 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -685,7 +685,7 @@
 			)
 		)
 		(property "LCSC Part Name" "电极"
-			(at 0 0 0)
+			(at 0 6.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -695,23 +695,35 @@
 				)
 			)
 		)
-		(symbol "2LC000-739_1_0"
-			(rectangle
-				(start -2.54 2.54)
-				(end 2.54 -2.54)
+		(symbol "2LC000-739_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
 				(stroke
-					(width 0.254)
-					(type solid)
-					(color 160 0 0 1)
+					(width 0)
+					(type default)
 				)
 				(fill
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(circle
+				(center 0 0)
+				(radius 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "2LC000-739_1_0"
+			(pin passive line
 				(at -5.08 0 0)
 				(length 2.54)
-				(name "1"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1857,6 +1869,520 @@
 					(effects
 						(font
 							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BWIPX-1-001E"
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "RF"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "file:///${KIPRJMOD}/../Datasheets/BWIPX-1-001E.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BWIPX-1-001E_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.54 2.54)
+				(end -2.54 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "BWIPX-1-001E_1_1"
+			(pin passive line
+				(at 0 -5.08 90)
+				(length 3.81)
+				(name "SIG"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "CID10N65D5"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Footprints:DFN-8_L6.0-W5.0-P1.27-BL-EP4.4_1"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/CID10N65D5/24099585.html"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "CID10N65D5"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Tokmas(托克马斯)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" "C22446731"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part Name" "氮化镓MOS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "CID10N65D5_1_0"
+			(polyline
+				(pts
+					(xy -5.08 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+					(color 160 0 0 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.794 0) (xy -4.318 -0.508) (xy -4.318 -0.508) (xy -4.318 0.508) (xy -4.318 0.508) (xy -2.794 0)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+					(color 160 0 0 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 2.286) (xy -2.54 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+					(color 160 0 0 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 1.778) (xy 0 1.778) (xy 0 1.778) (xy 0 2.54) (xy 0 2.54) (xy 0 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+					(color 160 0 0 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -3.81) (xy 0 -2.54) (xy 0 -2.54) (xy 0 -2.54) (xy 0 -2.54) (xy 0 -2.54) (xy 0 -2.54)
+					(xy 0 -1.778) (xy 0 -1.778) (xy -2.54 -1.778)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+					(color 160 0 0 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(hide yes)
+				(name "D"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(hide yes)
+				(name "D"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(hide yes)
+				(name "D"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(hide yes)
+				(name "S"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -3.81 0)
+				(length 2.54)
+				(name "SK"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(hide yes)
+				(name "S"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(hide yes)
+				(name "D"
+					(effects
+						(font
+							(size 0.0254 0.0254)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 0.0254 0.0254)
 						)
 					)
 				)
@@ -12965,33 +13491,13 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "UCC27517DBVR"
+	(symbol "TS30050050-040"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "UCC27517DBVR"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Footprints:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
+		(property "Reference" "TS30050050-040"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13002,7 +13508,39 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/cn/lit/gpn/ucc27517"
+		(property "Value" "TS30050050-040"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Footprints:SMD_L5.0-W5.0_CON1_5X5_SMD"
+			(at -2.286 8.382 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/TS30050050-040/53660876.html"
+			(at -2.286 8.382 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13013,8 +13551,8 @@
 				)
 			)
 		)
-		(property "Description" "Driven Configuration:Low Side Load Type:IGBT；MOSFET Number of Drivers:1 Current - Output Low(IOL):4A Current - Output High(IOH):4A Voltage - Supply:4.5V~18V Voltage - Supply:4.5V~18V Rise Time:8ns Fall Time:7ns Propagation Delay tpLH:- Propagation Delay t"
-			(at 0 0 0)
+		(property "Manufacturer Part" "TS30050050-040"
+			(at -0.762 6.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13024,8 +13562,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "UCC27517DBVR"
-			(at 0 0 0)
+		(property "Manufacturer" "XFCN(兴飞)"
+			(at 0 6.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13035,19 +13573,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TI(德州仪器)"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C99395"
-			(at 0 0 0)
+		(property "Supplier Part" "C51018168"
+			(at 2.032 7.366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13058,7 +13585,7 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 0 0 0)
+			(at 1.524 6.096 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13068,8 +13595,8 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "UCC2751x单通道、高速、低侧栅极驱动器"
-			(at 0 0 0)
+		(property "LCSC Part Name" "电源铜端子5*5*4 贴片式带M3通孔 镀哑锡"
+			(at -2.286 8.382 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13079,31 +13606,115 @@
 				)
 			)
 		)
-		(symbol "UCC27517DBVR_1_0"
+		(symbol "TS30050050-040_1_0"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TS30050050-040_1_1"
 			(rectangle
-				(start -2.54 -8.128)
-				(end 5.842 7.62)
+				(start -2.54 2.54)
+				(end 2.54 -2.54)
 				(stroke
-					(width 0)
-					(type default)
+					(width 0.254)
+					(type solid)
+					(color 160 0 0 1)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
-			(circle
-				(center -1.778 6.858)
-				(radius 0.381)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "UCC27517DBVR"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 7.62 -4.064 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "UCC27517DBVR"
+			(at 14.224 -5.842 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "file:///${KIPRJMOD}/../Datasheets/ucc27517.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "UCC27517DBVR_1_1"
+			(rectangle
+				(start -6.35 6.35)
+				(end 6.35 -6.35)
 				(stroke
 					(width 0)
-					(type default)
+					(type solid)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
-			(pin input line
-				(at -5.08 5.08 0)
+			(pin power_in line
+				(at 0 8.89 270)
 				(length 2.54)
 				(name "VDD"
 					(effects
@@ -13120,8 +13731,8 @@
 					)
 				)
 			)
-			(pin input line
-				(at -5.08 2.54 0)
+			(pin power_in line
+				(at 0 -8.89 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -13139,7 +13750,7 @@
 				)
 			)
 			(pin input line
-				(at -5.08 0 0)
+				(at -8.89 3.81 0)
 				(length 2.54)
 				(name "IN+"
 					(effects
@@ -13157,7 +13768,7 @@
 				)
 			)
 			(pin input line
-				(at -5.08 -2.54 0)
+				(at -8.89 -3.81 0)
 				(length 2.54)
 				(name "IN-"
 					(effects
@@ -13174,8 +13785,8 @@
 					)
 				)
 			)
-			(pin input line
-				(at -5.08 -5.08 0)
+			(pin power_out line
+				(at 8.89 0 180)
 				(length 2.54)
 				(name "OUT"
 					(effects
@@ -13314,7 +13925,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 0 0)
+			(at 6.35 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13323,8 +13934,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
+		(property "Value" "VPS8701B"
+			(at 10.414 -6.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13333,18 +13944,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/VPS8701B/5866669.html"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13355,7 +13955,7 @@
 				)
 			)
 		)
-		(property "Description" "Input Voltage:6V~30V Input Voltage:6V~30V Drain to Source Voltage:30V RDS(on):250mΩ；600mΩ Quiescent Current:2.1mA Operating Temperature:-40°C~+125°C Operating Temperature:-40°C~+125°C"
+		(property "Datasheet" "file:///${KIPRJMOD}/../Datasheets/VPS8701B.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13366,7 +13966,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "VPS8701B"
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13377,64 +13977,20 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VPSC(源特科技)"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C5189123"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "DCDC隔离芯片"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "VPS8701B_1_0"
+		(symbol "VPS8701B_1_1"
 			(rectangle
-				(start -6.35 5.08)
-				(end 6.35 -5.08)
+				(start -5.08 7.62)
+				(end 5.08 -7.62)
 				(stroke
 					(width 0)
-					(type default)
+					(type solid)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
-			(pin unspecified line
-				(at -8.89 2.54 0)
+			(pin input line
+				(at -7.62 2.54 0)
 				(length 2.54)
 				(name "EN"
 					(effects
@@ -13451,8 +14007,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -8.89 0 0)
+			(pin power_in line
+				(at 0 -10.16 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -13469,8 +14025,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -8.89 -2.54 0)
+			(pin input line
+				(at -7.62 -2.54 0)
 				(length 2.54)
 				(name "CLK"
 					(effects
@@ -13487,8 +14043,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 8.89 -2.54 180)
+			(pin output line
+				(at 7.62 -2.54 180)
 				(length 2.54)
 				(name "VD2"
 					(effects
@@ -13505,8 +14061,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 8.89 0 180)
+			(pin power_in line
+				(at 0 10.16 270)
 				(length 2.54)
 				(name "VIN"
 					(effects
@@ -13523,8 +14079,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 8.89 2.54 180)
+			(pin output line
+				(at 7.62 2.54 180)
 				(length 2.54)
 				(name "VD1"
 					(effects
@@ -13560,7 +14116,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "VPT87DDF01B"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13967,7 +14523,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -7.62 10.16 0)
 				(length 2.54)
 				(name "1"
@@ -13985,7 +14541,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -7.62 0 0)
 				(length 2.54)
 				(name "2"
@@ -14003,7 +14559,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -7.62 2.54 0)
 				(length 2.54)
 				(name "3"
@@ -14021,7 +14577,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -7.62 -7.62 0)
 				(length 2.54)
 				(name "4"
@@ -14039,7 +14595,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 7.62 -7.62 180)
 				(length 2.54)
 				(name "5"
@@ -14057,7 +14613,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 7.62 0 180)
 				(length 2.54)
 				(name "6"
@@ -14075,7 +14631,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 7.62 2.54 180)
 				(length 2.54)
 				(name "7"
@@ -14093,7 +14649,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 7.62 10.16 180)
 				(length 2.54)
 				(name "8"
