@@ -1,0 +1,12 @@
+# KiCad lock files
+*.lck
+
+# KiCad backups
+_restore_backup_*/
+*-backups/
+
+# Backup files
+*.bak
+
+# KiCad cache
+fp-info-cache
