@@ -630,6 +630,21 @@
       "Net-(D4-K)": [
         "LV"
       ],
+      "Net-(D5-A)": [
+        "LV"
+      ],
+      "Net-(D5-K)": [
+        "LV"
+      ],
+      "Net-(D6-A)": [
+        "LV"
+      ],
+      "Net-(RF1-SIG)": [
+        "SN"
+      ],
+      "Net-(RF2-SIG)": [
+        "LV"
+      ],
       "Net-(U1-OUTB)": [
         "SN"
       ],
@@ -642,8 +657,20 @@
       "Net-(U10-VIN)": [
         "CMD"
       ],
+      "Net-(U12-VD1)": [
+        "CMD"
+      ],
+      "Net-(U12-VD2)": [
+        "CMD"
+      ],
+      "Net-(U12-VIN)": [
+        "CMD"
+      ],
       "Net-(U14-REF)": [
         "SN"
+      ],
+      "Net-(U15-REF)": [
+        "LV"
       ],
       "Net-(U2-OUTB)": [
         "LV"
@@ -664,6 +691,9 @@
         "CMD"
       ],
       "unconnected-(U10-CLK-Pad3)": [
+        "CMD"
+      ],
+      "unconnected-(U12-CLK-Pad3)": [
         "CMD"
       ],
       "unconnected-(U2-INA-Pad7)": [
@@ -894,7 +924,7 @@
         "uuid": "54da868b-1c35-4bf3-8139-b819fd52e26e"
       }
     ],
-    "used_designators": "RF1-2,#PWR31",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
