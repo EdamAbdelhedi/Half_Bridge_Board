@@ -23,3 +23,11 @@
 	(constraint creepage (min 4mm))
 	(condition "A.hasNetclass('Earth') && B.hasNetclass('HV') || B.hasNetclass('LV') || B.hasNetclass('SN')")
 )
+(rule "Creepage distance 3"
+	(constraint creepage (min 4mm))
+	(condition "A.hasNetclass('HV') && B.hasNetclass('LV') || B.hasNetclass('SN')")
+)
+(rule "Creepage distance 4"
+	(constraint creepage (min 4mm))
+	(condition "A.hasNetclass('LV') && B.hasNetclass('SN')")
+)

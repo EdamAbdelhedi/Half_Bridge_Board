@@ -4948,6 +4948,12 @@
 		(uuid "a02f43fe-95c7-4ef4-a47d-27684a85588d")
 	)
 	(junction
+		(at 228.6 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a391b0e1-c1f6-4d7e-b343-693e4cba7cb3")
+	)
+	(junction
 		(at 203.2 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4978,6 +4984,12 @@
 		(uuid "b2987ac4-1bba-4ba8-a518-5602c38d0eda")
 	)
 	(junction
+		(at 228.6 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b42b7613-f573-4b51-8e90-3fec282ed0d5")
+	)
+	(junction
 		(at 193.04 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5000,12 +5012,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c3699a77-5583-4ad4-9813-a28f1efca58a")
-	)
-	(junction
-		(at 238.76 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c9ed7cd0-bca4-4d28-a01b-1d5a5d18afe2")
 	)
 	(junction
 		(at 144.78 119.38)
@@ -5084,12 +5090,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e8f253e3-95b5-45e2-bc19-7310fee5c0b3")
-	)
-	(junction
-		(at 228.6 138.43)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ec18777f-7600-4a0d-8871-7684fadddf23")
 	)
 	(junction
 		(at 157.48 78.74)
@@ -5323,6 +5323,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 129.54) (xy 228.6 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f192de4-2ab3-4365-9856-31c471c0d36b")
+	)
+	(wire
+		(pts
 			(xy 213.36 100.33) (xy 203.2 100.33)
 		)
 		(stroke
@@ -5373,7 +5383,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 116.84) (xy 238.76 116.84)
+			(xy 228.6 116.84) (xy 248.92 116.84)
 		)
 		(stroke
 			(width 0)
@@ -5450,16 +5460,6 @@
 			(type default)
 		)
 		(uuid "18d46178-71bf-4587-a182-4a7d2db84894")
-	)
-	(wire
-		(pts
-			(xy 228.6 138.43) (xy 228.6 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "192933e9-938d-46e6-97d9-7a710deb7dee")
 	)
 	(wire
 		(pts
@@ -5703,16 +5703,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 116.84) (xy 248.92 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e368d7f-d0c2-42ce-95fe-3f75e63496ff")
-	)
-	(wire
-		(pts
 			(xy 342.9 105.41) (xy 342.9 111.76)
 		)
 		(stroke
@@ -5860,6 +5850,16 @@
 			(type default)
 		)
 		(uuid "38e67e4f-c56b-4499-90ef-4a7f9cd07fa2")
+	)
+	(wire
+		(pts
+			(xy 237.49 219.71) (xy 237.49 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3977bf38-fd21-407d-be1d-c2b1d2e6b16f")
 	)
 	(wire
 		(pts
@@ -6383,6 +6383,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 222.25) (xy 252.73 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f337497-2b78-40e8-89f8-9fe419cc85fa")
+	)
+	(wire
+		(pts
 			(xy 91.44 129.54) (xy 91.44 130.81)
 		)
 		(stroke
@@ -6460,6 +6470,16 @@
 			(type default)
 		)
 		(uuid "6b019b65-44c3-41bd-840b-24dbaf42e2c6")
+	)
+	(wire
+		(pts
+			(xy 252.73 222.25) (xy 252.73 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c970c5d-2312-496b-82f3-ac2458387380")
 	)
 	(wire
 		(pts
@@ -6843,6 +6863,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 222.25) (xy 241.3 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93579cab-3057-4b70-a180-c5a21e109dc3")
+	)
+	(wire
+		(pts
 			(xy 218.44 170.18) (xy 220.98 170.18)
 		)
 		(stroke
@@ -6893,7 +6923,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 138.43) (xy 229.87 138.43)
+			(xy 228.6 146.05) (xy 229.87 146.05)
 		)
 		(stroke
 			(width 0)
@@ -7190,16 +7220,6 @@
 			(type default)
 		)
 		(uuid "ba9d7194-10ab-463e-bfb4-4f7df10170d4")
-	)
-	(wire
-		(pts
-			(xy 228.6 129.54) (xy 228.6 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb1286ba-8ce7-4233-8963-df13754307ea")
 	)
 	(wire
 		(pts
@@ -7613,6 +7633,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 146.05) (xy 228.6 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7e8ba76-aece-4fcf-9b2b-f5d28bfed881")
+	)
+	(wire
+		(pts
 			(xy 165.1 118.11) (xy 175.26 118.11)
 		)
 		(stroke
@@ -7643,7 +7673,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 114.3) (xy 238.76 116.84)
+			(xy 228.6 114.3) (xy 228.6 116.84)
 		)
 		(stroke
 			(width 0)
@@ -7842,10 +7872,11 @@
 		(uuid "fccb3556-6512-4ce1-ae88-cb266c2b8890")
 	)
 	(label "SN"
-		(at 228.6 135.89 0)
+		(at 228.6 142.24 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(face "Arial")
+				(size 1.778 1.778)
 			)
 			(justify left bottom)
 		)
@@ -8252,6 +8283,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "Arial")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -9560,7 +9592,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 238.76 114.3 0)
+		(at 228.6 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9568,10 +9600,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1c06ee5e-9258-418b-8125-9caa6fcf9d9b")
 		(property "Reference" "#PWR011"
-			(at 238.76 118.11 0)
+			(at 228.6 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9582,17 +9613,19 @@
 			)
 		)
 		(property "Value" "+VDC"
-			(at 238.76 109.22 0)
+			(at 229.87 112.522 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Arial")
+					(size 1.778 1.778)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 114.3 0)
+			(at 228.6 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9603,7 +9636,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 114.3 0)
+			(at 228.6 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9614,7 +9647,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 238.76 114.3 0)
+			(at 228.6 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9657,8 +9690,9 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "TS30050050-040"
 			(at 267.97 182.88 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9689,7 +9723,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Tin SMD type 30A 4mm M3 SMD Screw Connectors RoHS"
 			(at 267.97 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9975,6 +10009,83 @@
 			(project "Half_Bridge_Board"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 252.73 219.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21cae253-670b-49d6-ab58-adad0e47df98")
+		(property "Reference" "#PWR035"
+			(at 252.73 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 252.73 216.154 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.73 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 252.73 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "963a44d8-bc29-4cd6-892f-e68f07fad414")
+		)
+		(instances
+			(project "Half_Bridge_Board"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e"
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -11498,8 +11609,9 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "HC-PBB08-2-20-F-H3.0-G1-R-P-04"
 			(at 62.23 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11530,7 +11642,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CONN Board-to-Board 20POS SMD"
 			(at 62.23 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12680,7 +12792,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "TS30050050-040"
 			(at 267.97 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12713,7 +12825,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Tin SMD type 30A 4mm M3 SMD Screw Connectors RoHS"
 			(at 267.97 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -14125,25 +14237,26 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7a46d9ae-047f-45f0-aff6-3055990ddf7a")
 		(property "Reference" "U11"
-			(at 229.87 125.0949 0)
+			(at 229.616 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "Arial")
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 228.6 124.46 0)
+		(property "Value" "GaN Mosfet"
+			(at 234.188 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "Arial")
 					(size 1.27 1.27)
 				)
 			)
@@ -14170,7 +14283,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "650V GaN-on-Silicom Mosfet"
 			(at 228.6 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -14226,6 +14339,17 @@
 			)
 		)
 		(property "LCSC Part Name" "氮化镓MOS"
+			(at 228.6 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22446731"
 			(at 228.6 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -14361,6 +14485,83 @@
 			(project "Half_Bridge_Board"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 237.49 219.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7bb48ce2-8c39-422e-a79b-712909f164d8")
+		(property "Reference" "#PWR034"
+			(at 237.49 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 237.49 216.154 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 237.49 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ea46995-e514-47cf-8442-06f341b59b87")
+		)
+		(instances
+			(project "Half_Bridge_Board"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e"
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -15120,12 +15321,13 @@
 			)
 		)
 		(property "Value" "PGND"
-			(at 232.918 187.452 0)
+			(at 233.934 187.198 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Arial")
+					(size 1.778 1.778)
 				)
 			)
 		)
@@ -15781,22 +15983,24 @@
 		(fields_autoplaced yes)
 		(uuid "9c8a02d4-ada8-40b2-b836-d643ada4444a")
 		(property "Reference" "C5"
-			(at 252.73 151.1299 0)
+			(at 252.73 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "Arial")
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
 		)
 		(property "Value" "1uF"
-			(at 252.73 153.6699 0)
+			(at 252.73 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "Arial")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -16421,22 +16625,24 @@
 		(fields_autoplaced yes)
 		(uuid "b3079ca8-99af-4a45-b17d-c0db43f1ddfc")
 		(property "Reference" "C7"
-			(at 264.16 151.1299 0)
+			(at 264.16 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "Arial")
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
 		)
 		(property "Value" "1uF"
-			(at 264.16 153.6699 0)
+			(at 264.16 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "Arial")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -16500,25 +16706,26 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b4417514-5180-47b9-9431-60d9397ade0c")
 		(property "Reference" "U8"
-			(at 229.87 170.8149 0)
+			(at 229.87 169.418 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "Arial")
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 228.6 170.18 0)
+		(property "Value" "GaN Mosfet"
+			(at 233.426 171.196 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "Arial")
 					(size 1.27 1.27)
 				)
 			)
@@ -16545,7 +16752,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "650V GaN-on-Silicom Mosfet"
 			(at 228.6 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -16601,6 +16808,17 @@
 			)
 		)
 		(property "LCSC Part Name" "氮化镓MOS"
+			(at 228.6 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22446731"
 			(at 228.6 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -16974,6 +17192,86 @@
 			(project "Half_Bridge_Board"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e"
 					(reference "#PWR0720")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 245.11 222.25 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c37ab2b9-aa85-4884-a8c9-f21ec6b7fe57")
+		(property "Reference" "R5"
+			(at 245.11 215.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 245.11 218.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Footprints:R_0805_2012Metric"
+			(at 245.11 224.028 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 245.11 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60f4d00e-2015-4571-b127-6989207eccea")
+		)
+		(pin "2"
+			(uuid "34d82b0e-a00b-4667-9138-952165579383")
+		)
+		(instances
+			(project "Half_Bridge_Board"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -18797,7 +19095,7 @@
 	)
 	(symbol
 		(lib_id "Symbols:TS30050050-040")
-		(at 234.95 138.43 0)
+		(at 234.95 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18807,7 +19105,7 @@
 		(dnp no)
 		(uuid "eeaef18e-cadc-490e-a4e0-2e324781a857")
 		(property "Reference" "J3"
-			(at 234.95 138.43 0)
+			(at 234.95 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18816,8 +19114,9 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 234.95 138.43 0)
+		(property "Value" "TS30050050-040"
+			(at 234.95 146.05 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18827,7 +19126,7 @@
 			)
 		)
 		(property "Footprint" "Footprints:SMD_L5.0-W5.0_CON1_5X5_SMD"
-			(at 233.68 123.444 0)
+			(at 233.68 131.064 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18838,7 +19137,7 @@
 			)
 		)
 		(property "Datasheet" "https://item.szlcsc.com/datasheet/TS30050050-040/53660876.html"
-			(at 233.68 123.444 0)
+			(at 233.68 131.064 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18848,8 +19147,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 234.95 138.43 0)
+		(property "Description" "Tin SMD type 30A 4mm M3 SMD Screw Connectors RoHS"
+			(at 234.95 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18860,7 +19159,7 @@
 			)
 		)
 		(property "Manufacturer Part" "TS30050050-040"
-			(at 234.696 125.73 0)
+			(at 234.696 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18871,7 +19170,7 @@
 			)
 		)
 		(property "Manufacturer" "XFCN(兴飞)"
-			(at 234.696 125.73 0)
+			(at 234.696 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18882,7 +19181,7 @@
 			)
 		)
 		(property "Supplier Part" "C51018168"
-			(at 234.696 125.73 0)
+			(at 234.696 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18893,7 +19192,7 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 234.442 127.254 0)
+			(at 234.442 134.874 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18904,7 +19203,7 @@
 			)
 		)
 		(property "LCSC Part Name" "电源铜端子5*5*4 贴片式带M3通孔 镀哑锡"
-			(at 233.68 123.444 0)
+			(at 233.68 131.064 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18915,7 +19214,7 @@
 			)
 		)
 		(property "LCSC" "C51018168"
-			(at 234.95 138.43 0)
+			(at 234.95 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
