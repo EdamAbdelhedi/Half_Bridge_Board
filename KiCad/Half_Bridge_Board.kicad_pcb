@@ -9596,14 +9596,6 @@
 		(path "/433d3fec-33b8-4935-8223-f28b26f0fd0c")
 		(sheetname "/")
 		(sheetfile "Half_Bridge_Board.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "5" "7" "9" "11" "13" "15" "17" "19" "2" "4" "6" "8" "10"
-					"12" "14" "16" "18" "20"
-				)
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -4.95 2.2)
