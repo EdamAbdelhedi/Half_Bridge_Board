@@ -10,6 +10,3 @@ _restore_backup_*/
 
 # KiCad cache
 fp-info-cache
-*.FCBak
-*.bkp
-*.kicad_prl
