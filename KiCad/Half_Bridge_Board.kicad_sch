@@ -9298,7 +9298,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "positioning foot"
+		(property "Value" "locating foot"
 			(at 325.628 60.198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14370,7 +14370,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "positioning foot"
+		(property "Value" "locating foot"
 			(at 325.882 78.994 0)
 			(show_name no)
 			(do_not_autoplace no)

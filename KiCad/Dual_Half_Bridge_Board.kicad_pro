@@ -927,7 +927,7 @@
         "uuid": "54da868b-1c35-4bf3-8139-b819fd52e26e"
       }
     ],
-    "used_designators": "N1-2",
+    "used_designators": "R30-35,#PWR48,#PWR52,#PWR57,#PWR59,#PWR61,#PWR69-84,#PWR726,#PWR822-823,#PWR825,#PWR830,#PWR833,U21,U23,U26,C9,C27,C32-33",
     "variants": []
   },
   "sheets": [
@@ -942,6 +942,10 @@
     [
       "ca0f14ec-e3bb-4212-a007-5f5c45681f68",
       "Half_Bridge_Control_Board"
+    ],
+    [
+      "ee6f0abb-8192-41f9-876e-1eb0c78a7364",
+      "MCU"
     ]
   ],
   "text_variables": {},
