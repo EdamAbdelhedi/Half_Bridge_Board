@@ -1,0 +1,151 @@
+(version 1)
+(rule "IEC60664 Outer Reinforced Clearance CMD/HV"
+	(layer outer)
+	(constraint clearance (min 3mm))
+	(condition "A.hasNetclass('CMD') && B.hasNetclass('HV')")
+)
+(rule "IEC60664 Outer Basic Clearance Earth/LV"
+	(layer outer)
+	(constraint clearance (min 1.5mm))
+	(condition "A.hasNetclass('Earth') && B.hasNetclass('LV')")
+)
+(rule "IEC60664 Outer Reinforced Creepage CMD/HV"
+	(layer outer)
+	(constraint creepage (min 8mm))
+	(condition "A.hasNetclass('CMD') && B.hasNetclass('HV')")
+)
+(rule "IEC60664 Outer Basic Creepage Earth/HV"
+	(layer outer)
+	(constraint creepage (min 4mm))
+	(condition "A.hasNetclass('Earth') && B.hasNetclass('HV')")
+)
+(rule "IEC60664 Inner Reinforced Clearence CMD/HV"
+	(layer inner)
+	(constraint clearance (min 3mm))
+	(condition "A.hasNetclass('CMD') && B.hasNetclass('HV')")
+)
+(rule "IEC60664 Inner Basic clearance Earth/HV"
+	(layer inner)
+	(constraint clearance (min 1.5mm))
+	(condition "A.hasNetclass('Earth') && B.hasNetclass('HV')")
+)
+(rule "IEC60664 Inner Reinforced Creepage CMD/HV"
+	(layer inner)
+	(constraint creepage (min 1.16mm))
+	(condition "A.hasNetclass('CMD') && B.hasNetclass('HV')")
+)
+(rule "IEC60664 Inner Basic Creepage Earth/HV"
+	(layer inner)
+	(constraint creepage (min 0.56mm))
+	(condition "A.hasNetclass('Earth') && B.hasNetclass('HV')")
+)
+(rule "IPC2221 A6 HV/LV"
+	(layer outer)
+	(constraint clearance (min 1.5mm))
+	(condition "A.hasNetclass('HV') && B.hasNetclass('LV') && A.Type == 'Pad' && B.Type == 'Pad'")
+)
+(rule "IPC2221 B4 HV/LV"
+	(layer outer)
+	(constraint clearance (min 0.8mm))
+	(condition "A.hasNetclass('HV') && B.hasNetclass('LV') && A.Type == 'Track' || A.Type == 'Zone' || A.Type == 'Pad' || A.Type == 'Via' && B.Type == 'Track' || B.Type == 'Zone' || B.Type == 'Pad' || B.Type == 'Via'")
+)
+(rule "IPC2221 A6 HV/SN"
+	(layer outer)
+	(constraint clearance (min 1.5mm))
+	(condition "A.hasNetclass('HV') && B.hasNetclass('SN') && A.Type == 'Pad' && B.Type == 'Pad'")
+)
+(rule "IPC2221 B4 HV/SN"
+	(layer outer)
+	(constraint clearance (min 0.8mm))
+	(condition "A.hasNetclass('HV') && B.hasNetclass('SN') && A.Type == 'Track' || A.Type == 'Zone' || A.Type == 'Pad' || A.Type == 'Via' && B.Type == 'Track' || B.Type == 'Zone' || B.Type == 'Pad' || B.Type == 'Via'")
+)
+(rule "IPC2221 A6 LV/SN"
+	(layer outer)
+	(constraint clearance (min 1.5mm))
+	(condition "A.hasNetclass('LV') && B.hasNetclass('SN') && A.Type == 'Pad' && B.Type == 'Pad'")
+)
+(rule "IPC2221 B4 LV/SN "
+	(layer outer)
+	(constraint clearance (min 0.8mm))
+	(condition "A.hasNetclass('LV') && B.hasNetclass('SN') && A.Type == 'Track' || A.Type == 'Zone' || A.Type == 'Pad' || A.Type == 'Via' && B.Type == 'Track' || B.Type == 'Zone' || B.Type == 'Pad' || B.Type == 'Via'")
+)
+(rule "IEC60664 Outer Reinforced Clearance CMD/LV"
+	(layer outer)
+	(constraint clearance (min 3mm))
+	(condition "A.hasNetclass('CMD') && B.hasNetclass('LV') && !A.hasNetclass('Earth')")
+)
+(rule "IEC60664 Outer Reinforced Clearance CMD/SN"
+	(layer outer)
+	(constraint clearance (min 3mm))
+	(condition "A.hasNetclass('CMD') && B.hasNetclass('SN')")
+)
+(rule "IEC60664 Outer Basic Clearance Earth/HV"
+	(layer outer)
+	(constraint clearance (min 1.5mm))
+	(condition "A.hasNetclass('Earth') && B.hasNetclass('HV')")
+)
+(rule "IEC60664 Outer Basic Clearance Earth/SN"
+	(layer outer)
+	(constraint clearance (min 1.5mm))
+	(condition "A.hasNetclass('Earth') && B.hasNetclass('SN')")
+)
+(rule "IEC60664 Inner Reinforced Clearence CMD/LV"
+	(layer inner)
+	(constraint clearance (min 3mm))
+	(condition "A.hasNetclass('CMD') && B.hasNetclass('LV')")
+)
+(rule "IEC60664 Inner Reinforced Clearence CMD/SN"
+	(layer inner)
+	(constraint clearance (min 3mm))
+	(condition "A.hasNetclass('CMD') && B.hasNetclass('SN')")
+)
+(rule "IEC60664 Inner Basic clearance Earth/LV"
+	(layer inner)
+	(constraint clearance (min 1.5mm))
+	(condition "A.hasNetclass('Earth') && B.hasNetclass('LV')")
+)
+(rule "IEC60664 Inner Basic clearance Earth/SN"
+	(layer inner)
+	(constraint clearance (min 1.5mm))
+	(condition "A.hasNetclass('Earth') && B.hasNetclass('SN')")
+)
+(rule "IEC60664 Outer Reinforced Creepage CMD/LV"
+	(layer outer)
+	(constraint creepage (min 8mm))
+	(condition "A.hasNetclass('CMD') && B.hasNetclass('LV')")
+)
+(rule "IEC60664 Outer Reinforced Creepage CMD/SN"
+	(layer outer)
+	(constraint creepage (min 8mm))
+	(condition "A.hasNetclass('CMD') && B.hasNetclass('SN')")
+)
+(rule "IEC60664 Outer Basic Creepage Earth/LV"
+	(layer outer)
+	(constraint creepage (min 4mm))
+	(condition "A.hasNetclass('Earth') && B.hasNetclass('LV')")
+)
+(rule "IEC60664 Outer Basic Creepage Earth/SN"
+	(layer outer)
+	(constraint creepage (min 4mm))
+	(condition "A.hasNetclass('Earth') && B.hasNetclass('SN')")
+)
+(rule "IEC60664 Inner Reinforced Creepage CMD/SN"
+	(layer inner)
+	(constraint creepage (min 1.16mm))
+	(condition "A.hasNetclass('CMD') && B.hasNetclass('SN')")
+)
+(rule "IEC60664 Inner Reinforced Creepage CMD/LV"
+	(layer inner)
+	(constraint creepage (min 1.16mm))
+	(condition "A.hasNetclass('CMD') && B.hasNetclass('LV')")
+)
+(rule "IEC60664 Inner Basic Creepage Earth/SN"
+	(layer inner)
+	(constraint creepage (min 0.56mm))
+	(condition "A.hasNetclass('Earth') && B.hasNetclass('SN')")
+)
+(rule "IEC60664 Inner Basic Creepage Earth/LV"
+	(layer inner)
+	(constraint creepage (min 0.56mm))
+	(condition "A.hasNetclass('Earth') && B.hasNetclass('LV')")
+)

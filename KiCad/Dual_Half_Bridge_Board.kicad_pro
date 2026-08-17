@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 1.6,
-          "height": 1.0,
-          "width": 1.0
+          "drill": 0.762,
+          "height": 75.0,
+          "width": 2.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 1.5,
-          "corner_smoothing": 2,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
-          "remove_islands": 1,
+          "remove_islands": 0,
           "thermal_relief_gap": 0.25,
           "thermal_relief_spoke_width": 0.25
         }
@@ -211,6 +211,7 @@
       ],
       "track_widths": [
         0.0,
+        0.2,
         0.3,
         0.4,
         0.5
@@ -594,6 +595,48 @@
       "/Half_Bridge_Board/KSN": [
         "SN"
       ],
+      "/Half_Bridge_Control_Board/I_{High}": [
+        "LV"
+      ],
+      "/Half_Bridge_Control_Board/I_{SN}": [
+        "LV"
+      ],
+      "/Half_Bridge_Control_Board/MES1+": [
+        "CMD"
+      ],
+      "/Half_Bridge_Control_Board/MES1-": [
+        "CMD"
+      ],
+      "/Half_Bridge_Control_Board/MES2+": [
+        "CMD"
+      ],
+      "/Half_Bridge_Control_Board/MES2-": [
+        "CMD"
+      ],
+      "/Half_Bridge_Control_Board/S0": [
+        "LV"
+      ],
+      "/Half_Bridge_Control_Board/S1": [
+        "LV"
+      ],
+      "/Half_Bridge_Control_Board/S2": [
+        "LV"
+      ],
+      "/Half_Bridge_Control_Board/S3": [
+        "LV"
+      ],
+      "/Half_Bridge_Control_Board/T1": [
+        "CMD"
+      ],
+      "/Half_Bridge_Control_Board/T2": [
+        "CMD"
+      ],
+      "/Half_Bridge_Control_Board/V_{High}": [
+        "LV"
+      ],
+      "/Half_Bridge_Control_Board/V_{SN}": [
+        "LV"
+      ],
       "/KSN": [
         "SN"
       ],
@@ -607,6 +650,9 @@
         "SN"
       ],
       "DGND": [
+        "CMD"
+      ],
+      "Earth": [
         "CMD"
       ],
       "KPGND": [
@@ -642,11 +688,35 @@
       "Net-(D6-A)": [
         "LV"
       ],
+      "Net-(R22-Pad1)": [
+        "HV"
+      ],
+      "Net-(R24-Pad1)": [
+        "HV"
+      ],
+      "Net-(R25-Pad1)": [
+        "HV"
+      ],
+      "Net-(R26-Pad1)": [
+        "SN"
+      ],
+      "Net-(R26-Pad2)": [
+        "SN"
+      ],
+      "Net-(R27-Pad2)": [
+        "SN"
+      ],
       "Net-(RF1-SIG)": [
         "SN"
       ],
       "Net-(RF2-SIG)": [
         "LV"
+      ],
+      "Net-(RJ1-G+)": [
+        "CMD"
+      ],
+      "Net-(RJ1-Y+)": [
+        "CMD"
       ],
       "Net-(U1-OUTB)": [
         "SN"
@@ -659,6 +729,9 @@
       ],
       "Net-(U10-VIN)": [
         "CMD"
+      ],
+      "Net-(U11-G)": [
+        "SN"
       ],
       "Net-(U12-VD1)": [
         "CMD"
@@ -675,17 +748,98 @@
       "Net-(U15-REF)": [
         "LV"
       ],
+      "Net-(U18-A0)": [
+        "LV"
+      ],
+      "Net-(U18-A1)": [
+        "LV"
+      ],
+      "Net-(U18-A2)": [
+        "LV"
+      ],
+      "Net-(U18-SCL)": [
+        "LV"
+      ],
+      "Net-(U18-SDA)": [
+        "LV"
+      ],
+      "Net-(U18-~{INT})": [
+        "LV"
+      ],
+      "Net-(U19-Pad1)": [
+        "SN"
+      ],
       "Net-(U2-OUTB)": [
+        "LV"
+      ],
+      "Net-(U20-VIN)": [
+        "LV"
+      ],
+      "Net-(U21-VIN)": [
+        "LV"
+      ],
+      "Net-(U24-FILTER)": [
+        "LV"
+      ],
+      "Net-(U24-VIOUT)": [
+        "LV"
+      ],
+      "Net-(U25-FILTER)": [
+        "LV"
+      ],
+      "Net-(U25-IP+-Pad1)": [
+        "HV"
+      ],
+      "Net-(U25-VIOUT)": [
         "LV"
       ],
       "Net-(U3-OUT)": [
         "LV"
       ],
+      "Net-(U31-SCLA)": [
+        "CMD"
+      ],
+      "Net-(U31-SDAA)": [
+        "CMD"
+      ],
+      "Net-(U35-ADJ)": [
+        "LV"
+      ],
+      "Net-(U36-ADJ)": [
+        "SN"
+      ],
       "Net-(U5-OUT)": [
         "SN"
       ],
+      "Net-(U8-G)": [
+        "LV"
+      ],
       "PGND": [
         "LV"
+      ],
+      "unconnected-(RJ2-G+-Pad11)": [
+        "CMD"
+      ],
+      "unconnected-(RJ2-G--Pad12)": [
+        "CMD"
+      ],
+      "unconnected-(RJ2-Y+-Pad9)": [
+        "CMD"
+      ],
+      "unconnected-(RJ2-Y--Pad10)": [
+        "CMD"
+      ],
+      "unconnected-(TR1-NC-Pad2)": [
+        "CMD"
+      ],
+      "unconnected-(TR1-NC-Pad3)": [
+        "CMD"
+      ],
+      "unconnected-(TR2-NC-Pad2)": [
+        "CMD"
+      ],
+      "unconnected-(TR2-NC-Pad3)": [
+        "CMD"
       ],
       "unconnected-(U1-INA-Pad7)": [
         "SN"
@@ -699,10 +853,88 @@
       "unconnected-(U12-CLK-Pad3)": [
         "CMD"
       ],
+      "unconnected-(U18-P04-Pad5)": [
+        "LV"
+      ],
+      "unconnected-(U18-P05-Pad6)": [
+        "LV"
+      ],
+      "unconnected-(U18-P06-Pad7)": [
+        "LV"
+      ],
+      "unconnected-(U18-P07-Pad8)": [
+        "LV"
+      ],
+      "unconnected-(U18-P10-Pad10)": [
+        "LV"
+      ],
+      "unconnected-(U18-P11-Pad11)": [
+        "LV"
+      ],
+      "unconnected-(U18-P12-Pad12)": [
+        "LV"
+      ],
+      "unconnected-(U18-P13-Pad13)": [
+        "LV"
+      ],
+      "unconnected-(U18-P14-Pad14)": [
+        "LV"
+      ],
+      "unconnected-(U18-P15-Pad15)": [
+        "LV"
+      ],
+      "unconnected-(U18-P16-Pad16)": [
+        "LV"
+      ],
+      "unconnected-(U18-P17-Pad17)": [
+        "LV"
+      ],
       "unconnected-(U2-INA-Pad7)": [
         "LV"
       ],
       "unconnected-(U2-OUTA-Pad2)": [
+        "CMD"
+      ],
+      "unconnected-(U23-A4-Pad1)": [
+        "LV"
+      ],
+      "unconnected-(U23-A5-Pad5)": [
+        "LV"
+      ],
+      "unconnected-(U23-A6-Pad2)": [
+        "LV"
+      ],
+      "unconnected-(U23-A7-Pad4)": [
+        "LV"
+      ],
+      "unconnected-(U26-A4-Pad1)": [
+        "LV"
+      ],
+      "unconnected-(U26-A5-Pad5)": [
+        "LV"
+      ],
+      "unconnected-(U26-A6-Pad2)": [
+        "LV"
+      ],
+      "unconnected-(U26-A7-Pad4)": [
+        "LV"
+      ],
+      "unconnected-(U31-NC-Pad10)": [
+        "LV"
+      ],
+      "unconnected-(U31-NC-Pad13)": [
+        "LV"
+      ],
+      "unconnected-(U31-NC-Pad15)": [
+        "LV"
+      ],
+      "unconnected-(U31-NC-Pad2)": [
+        "CMD"
+      ],
+      "unconnected-(U31-NC-Pad4)": [
+        "CMD"
+      ],
+      "unconnected-(U31-NC-Pad8)": [
         "CMD"
       ]
     },
@@ -867,8 +1099,8 @@
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
-      "sort_asc": false,
-      "sort_field": "Footprint"
+      "sort_asc": true,
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -927,7 +1159,7 @@
         "uuid": "54da868b-1c35-4bf3-8139-b819fd52e26e"
       }
     ],
-    "used_designators": "R30-35,#PWR48,#PWR52,#PWR57,#PWR59,#PWR61,#PWR69-84,#PWR726,#PWR822-823,#PWR825,#PWR830,#PWR833,U21,U23,U26,C9,C27,C32-33",
+    "used_designators": "R28,RJ1-3,U37,C34-35",
     "variants": []
   },
   "sheets": [

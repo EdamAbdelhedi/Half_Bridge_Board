@@ -10,3 +10,21 @@ _restore_backup_*/
 
 # KiCad cache
 fp-info-cache
+
+# KiCad local/history files
+*.kicad_prl
+.history/
+
+# FreeCAD backups
+*.FCBak
+
+# Fusion 360 files
+*.f3d
+
+# Generated mesh exports
+*.stl
+
+# Temporary / unnamed files
+untitled*
+Nouveau*
+Sans titre*

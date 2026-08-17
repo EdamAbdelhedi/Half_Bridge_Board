@@ -2,5 +2,5 @@
 	(version 7)
 	(lib (name "Footprints") (type "KiCad") (uri "${KIPRJMOD}/libs/footprints.pretty") (options "") (descr ""))
 	(lib (name "multiboard") (type "KiCad") (uri "${KIPRJMOD}/pcb_multiboard.pretty") (options "") (descr ""))
-                                                                                                                                (lib (name "pcb_multiboard")(type "KiCad")(uri "${KIPRJMOD}/pcb_multiboard.pretty")(options "")(descr "Multiboard exported footprints"))
+                                                                                                                                                                                                                                                                                                                          (lib (name "pcb_multiboard")(type "KiCad")(uri "${KIPRJMOD}/pcb_multiboard.pretty")(options "")(descr "Multiboard exported footprints"))
 )

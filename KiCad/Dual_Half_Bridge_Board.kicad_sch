@@ -447,7 +447,7 @@
 				(justify right)
 			)
 		)
-		(pin "EN" output
+		(pin "EN" input
 			(at 229.87 92.71 180)
 			(uuid "34138a2d-d36b-4b97-a524-a88b7be285fa")
 			(effects
@@ -467,7 +467,7 @@
 				(justify right)
 			)
 		)
-		(pin "PWM_H" output
+		(pin "PWM_H" input
 			(at 229.87 106.68 180)
 			(uuid "f9e128e7-e49d-45b7-9818-276295b3f917")
 			(effects
@@ -478,7 +478,7 @@
 				(justify left)
 			)
 		)
-		(pin "PWM_L" output
+		(pin "PWM_L" input
 			(at 229.87 120.65 180)
 			(uuid "5ab5aed0-14b6-439c-8259-2fa916136196")
 			(effects
