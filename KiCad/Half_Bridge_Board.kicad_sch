@@ -5729,6 +5729,12 @@
 		(uuid "b42b7613-f573-4b51-8e90-3fec282ed0d5")
 	)
 	(junction
+		(at 257.81 232.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7341ed6-3c84-4a76-884b-ffa3e8111357")
+	)
+	(junction
 		(at 205.74 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5823,12 +5829,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef98b277-e801-47ac-8fee-8cf9282a61b5")
-	)
-	(junction
-		(at 257.81 232.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f0b95fc8-afc3-4c15-8758-04febf86b796")
 	)
 	(junction
 		(at 186.69 189.23)
@@ -6680,16 +6680,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 232.41) (xy 257.81 232.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3abad71f-2509-4404-ba01-d6d8f6e4eafc")
-	)
-	(wire
-		(pts
 			(xy 196.85 180.34) (xy 196.85 176.53)
 		)
 		(stroke
@@ -6697,16 +6687,6 @@
 			(type default)
 		)
 		(uuid "3b4aca9d-e2ec-4625-b8f5-5319f86e0e27")
-	)
-	(wire
-		(pts
-			(xy 257.81 234.95) (xy 255.27 234.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ba74b98-4043-4fc0-94e3-03ba4d0bb209")
 	)
 	(wire
 		(pts
@@ -6917,6 +6897,16 @@
 			(type default)
 		)
 		(uuid "4d448a27-9d92-4d84-87a3-61b772405684")
+	)
+	(wire
+		(pts
+			(xy 255.27 234.95) (xy 257.81 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e12f163-9f61-42c2-b606-e329cc5f6bf2")
 	)
 	(wire
 		(pts
@@ -7937,6 +7927,16 @@
 			(type default)
 		)
 		(uuid "a4472a73-cd12-42b7-8153-8a3ab4ffc9f2")
+	)
+	(wire
+		(pts
+			(xy 255.27 232.41) (xy 257.81 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a46250a8-0008-4839-9191-a3fe78e41d2e")
 	)
 	(wire
 		(pts
@@ -10259,8 +10259,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x02_Counter_Clockwise")
-		(at 250.19 232.41 0)
-		(mirror y)
+		(at 247.65 232.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10270,7 +10269,7 @@
 		(dnp no)
 		(uuid "0938fbc5-8d75-4cc5-a4c9-dd019bb56aa9")
 		(property "Reference" "J8"
-			(at 249.174 229.362 0)
+			(at 248.666 229.362 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10291,7 +10290,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical_SMD"
-			(at 250.19 232.41 0)
+			(at 247.65 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10302,7 +10301,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 232.41 0)
+			(at 247.65 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10313,7 +10312,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x02, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 250.19 232.41 0)
+			(at 247.65 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10324,7 +10323,7 @@
 			)
 		)
 		(property "LCSC" "C919361"
-			(at 250.19 232.41 0)
+			(at 247.65 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

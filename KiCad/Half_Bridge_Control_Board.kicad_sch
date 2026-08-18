@@ -5743,12 +5743,6 @@
 		(uuid "c3d11c45-6c64-4fed-ac64-453345a28bae")
 	)
 	(junction
-		(at 337.82 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c64fc011-5856-41c6-af69-ba542cff3685")
-	)
-	(junction
 		(at 72.39 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5818,7 +5812,7 @@
 		(at 337.82 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "eaa5ac15-8b78-4a36-bcf1-07a7161b14c6")
+		(uuid "e4eb03cb-dbbc-497b-8b86-611ebe7d6f1e")
 	)
 	(junction
 		(at 337.82 120.65)
@@ -6524,16 +6518,6 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 129.54) (xy 337.82 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "325b2ffe-7aef-46d1-ab5e-6a474b5f26b7")
-	)
-	(wire
-		(pts
 			(xy 124.46 207.01) (xy 128.27 207.01)
 		)
 		(stroke
@@ -6934,7 +6918,7 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 137.16) (xy 337.82 140.97)
+			(xy 337.82 129.54) (xy 337.82 135.89)
 		)
 		(stroke
 			(width 0)
@@ -8561,16 +8545,6 @@
 			(type default)
 		)
 		(uuid "cb9ec42f-80f8-44c6-899f-3b2c31e9ec3a")
-	)
-	(wire
-		(pts
-			(xy 345.44 137.16) (xy 337.82 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbb77514-807a-4b9f-81ac-187a1b4e6edc")
 	)
 	(wire
 		(pts
@@ -18277,7 +18251,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x02_P2.54mm_Vertical_SMD"
+		(property "Footprint" "Footprints:HDR-SMD_4P-P2.54_F136-1202A2BMUB2"
 			(at 204.47 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -19954,139 +19928,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Symbols:SMTSO2005CTJ")
-		(at 350.52 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a85c151d-7395-4b03-8ee0-0bae1079f8c7")
-		(property "Reference" "U34"
-			(at 354.33 137.1599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 350.52 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Footprints:SMD_BD5.6-L5.6-W5.6-D3.6"
-			(at 350.52 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/SMTSO2005CTJ/3211735.html"
-			(at 350.52 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 350.52 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "SMTSO2005CTJ"
-			(at 350.52 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Sinhoo(雄和远景)"
-			(at 350.52 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C2916318"
-			(at 350.52 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 350.52 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "雄和远景，电路板表贴圆螺母柱，M2Xφ5.56X0.5+1.53，铜镀锡，编带装"
-			(at 350.52 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "81f245fc-cc56-463f-b32f-666a22ebd882")
-		)
-		(instances
-			(project "Dual_Half_Bridge_Board"
-				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
-					(reference "U34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 204.47 186.69 0)
 		(mirror y)
@@ -21355,7 +21196,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth")
-		(at 337.82 140.97 0)
+		(at 337.82 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21366,7 +21207,7 @@
 		(fields_autoplaced yes)
 		(uuid "b818f3f4-35a8-4407-8d5f-1671dcb19bf3")
 		(property "Reference" "#PWR098"
-			(at 337.82 147.32 0)
+			(at 337.82 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21377,7 +21218,7 @@
 			)
 		)
 		(property "Value" "Earth"
-			(at 337.82 146.05 0)
+			(at 337.82 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21387,7 +21228,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 337.82 140.97 0)
+			(at 337.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21398,7 +21239,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 337.82 140.97 0)
+			(at 337.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21409,7 +21250,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 337.82 140.97 0)
+			(at 337.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
