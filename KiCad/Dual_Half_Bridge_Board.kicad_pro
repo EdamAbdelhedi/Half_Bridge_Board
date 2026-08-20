@@ -111,14 +111,14 @@
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
-        "missing_courtyard": "ignore",
+        "missing_courtyard": "error",
         "missing_footprint": "warning",
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "ignore",
         "padstack": "warning",
-        "pth_inside_courtyard": "ignore",
+        "pth_inside_courtyard": "warning",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
         "silk_over_copper": "warning",
@@ -133,12 +133,12 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
-        "track_not_centered_on_via": "ignore",
+        "track_not_centered_on_via": "warning",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
-        "tuning_profile_track_geometries": "ignore",
+        "tuning_profile_track_geometries": "warning",
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",
@@ -465,7 +465,7 @@
       "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
       "footprint_link_issues": "warning",
-      "four_way_junction": "ignore",
+      "four_way_junction": "error",
       "global_label_dangling": "warning",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
@@ -491,7 +491,7 @@
       "similar_labels": "warning",
       "similar_power": "warning",
       "simulation_model_issue": "ignore",
-      "single_global_label": "ignore",
+      "single_global_label": "error",
       "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
@@ -502,7 +502,9 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
+    "pinned_footprint_libs": [
+      "Footprints"
+    ],
     "pinned_symbol_libs": [
       "Half_Bridge_Lib",
       "Symbols"
@@ -536,35 +538,56 @@
       {
         "name": "CMD",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
       {
         "name": "Earth",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
       {
         "name": "HV",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
       {
         "name": "LV",
-        "pcb_color": "rgb(61, 255, 193)",
-        "priority": 4,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 7,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
       {
         "name": "SN",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 6,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "analog",
+        "pcb_color": "rgb(44, 255, 0)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "i2c",
+        "pcb_color": "rgb(255, 0, 11)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "pwm",
+        "pcb_color": "rgb(255, 176, 11)",
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       }
@@ -596,22 +619,28 @@
         "SN"
       ],
       "/Half_Bridge_Control_Board/I_{High}": [
-        "LV"
+        "LV",
+        "analog"
       ],
       "/Half_Bridge_Control_Board/I_{SN}": [
-        "LV"
+        "LV",
+        "analog"
       ],
       "/Half_Bridge_Control_Board/MES1+": [
-        "CMD"
+        "CMD",
+        "analog"
       ],
       "/Half_Bridge_Control_Board/MES1-": [
-        "CMD"
+        "CMD",
+        "analog"
       ],
       "/Half_Bridge_Control_Board/MES2+": [
-        "CMD"
+        "CMD",
+        "analog"
       ],
       "/Half_Bridge_Control_Board/MES2-": [
-        "CMD"
+        "CMD",
+        "analog"
       ],
       "/Half_Bridge_Control_Board/S0": [
         "LV"
@@ -625,26 +654,54 @@
       "/Half_Bridge_Control_Board/S3": [
         "LV"
       ],
+      "/Half_Bridge_Control_Board/SCL": [
+        "CMD",
+        "i2c"
+      ],
+      "/Half_Bridge_Control_Board/SCL_{PWR}": [
+        "LV",
+        "i2c"
+      ],
+      "/Half_Bridge_Control_Board/SDA": [
+        "CMD",
+        "i2c"
+      ],
+      "/Half_Bridge_Control_Board/SDA_{PWR}": [
+        "LV",
+        "i2c"
+      ],
       "/Half_Bridge_Control_Board/T1": [
-        "CMD"
+        "CMD",
+        "analog"
       ],
       "/Half_Bridge_Control_Board/T2": [
+        "CMD",
+        "analog"
+      ],
+      "/Half_Bridge_Control_Board/USER_{LED1}": [
+        "CMD"
+      ],
+      "/Half_Bridge_Control_Board/USER_{LED2}": [
         "CMD"
       ],
       "/Half_Bridge_Control_Board/V_{High}": [
-        "LV"
+        "LV",
+        "analog"
       ],
       "/Half_Bridge_Control_Board/V_{SN}": [
-        "LV"
+        "LV",
+        "analog"
       ],
       "/KSN": [
         "SN"
       ],
       "/PWM_H": [
-        "CMD"
+        "CMD",
+        "pwm"
       ],
       "/PWM_L": [
-        "CMD"
+        "CMD",
+        "pwm"
       ],
       "/SN": [
         "SN"
@@ -716,6 +773,12 @@
         "CMD"
       ],
       "Net-(RJ1-Y+)": [
+        "CMD"
+      ],
+      "Net-(RJ2-G+)": [
+        "CMD"
+      ],
+      "Net-(RJ2-Y+)": [
         "CMD"
       ],
       "Net-(U1-OUTB)": [
@@ -1100,7 +1163,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "Value"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -1159,7 +1222,7 @@
         "uuid": "54da868b-1c35-4bf3-8139-b819fd52e26e"
       }
     ],
-    "used_designators": "RJ1-3,R28,U37,C34-35",
+    "used_designators": "#PWR103-104,R11,U37-38",
     "variants": []
   },
   "sheets": [
@@ -1174,10 +1237,6 @@
     [
       "ca0f14ec-e3bb-4212-a007-5f5c45681f68",
       "Half_Bridge_Control_Board"
-    ],
-    [
-      "ee6f0abb-8192-41f9-876e-1eb0c78a7364",
-      "MCU"
     ]
   ],
   "text_variables": {},

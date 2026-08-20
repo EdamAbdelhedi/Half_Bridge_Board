@@ -496,54 +496,6 @@
 			)
 		)
 	)
-	(sheet
-		(at 166.37 165.1)
-		(size 57.15 57.15)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "ee6f0abb-8192-41f9-876e-1eb0c78a7364")
-		(property "Sheetname" "MCU"
-			(at 166.37 163.7534 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Arial")
-					(size 2.54 2.54)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "untitled.kicad_sch"
-			(at 166.37 222.8346 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Dual_Half_Bridge_Board"
-				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e"
-					(page "4")
-				)
-			)
-		)
-	)
 	(sheet_instances
 		(path "/"
 			(page "1")

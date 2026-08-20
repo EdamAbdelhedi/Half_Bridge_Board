@@ -7,7 +7,7 @@
 		(at 0 -2.327 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "e13ee090-d460-40ec-930b-4a23765ffd25")
+		(uuid "cf5df2a5-2489-4212-bbfb-a1a428af4471")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 2.327 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "185ce967-7ff1-4e24-855b-8e23b89cfd51")
+		(uuid "bec9555c-d161-4bf7-ad8d-ae68b098eafd")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2a59fc4d-a7b1-4d1c-bea3-5a6ad0d2324d")
+		(uuid "8fc6021c-a269-45cd-b162-fe4898c056b7")
 		(effects
 			(font
 				(size 1 1)
@@ -43,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a9229bcd-d3d2-485e-90d0-2ecc4796fb20")
+		(uuid "f1e5838e-4ed1-41a7-80b3-3cd4dfb15642")
 		(effects
 			(font
 				(size 1 1)
@@ -54,14 +54,14 @@
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
 		(center 0 0)
-		(end 1.5 0)
+		(end 1 0)
 		(stroke
 			(width 0.254)
 			(type solid)
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "60b0b1ed-c6a0-4f4b-808c-281ac499ca27")
+		(uuid "6f3a19e2-f729-4d21-ba5e-74903da0d344")
 	)
 	(fp_rect
 		(start -1.3 -1.3)
@@ -72,12 +72,12 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "020d3b55-38f0-4601-bfb3-523a1800a348")
+		(uuid "6cb2f92a-e53a-4a5d-8e0d-14a79b089526")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "3d4fabda-927a-49cf-be94-0b7d1ea49ed3")
+		(uuid "c6bd6377-9458-4f3e-8e83-187150fba9e7")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -91,7 +91,7 @@
 		(drill 1.5)
 		(layers "*.Cu" "*.Mask")
 		(thermal_bridge_angle 90)
-		(uuid "bd253ae8-c8bf-4d7a-9771-6d9b95bcf14a")
+		(uuid "4127c4e5-082c-4923-bac8-d554eb5e2d4e")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/libs/footprints.pretty/footprints.3dshapes/2LC000-739-Corps.step"
