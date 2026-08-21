@@ -121,8 +121,8 @@
         "pth_inside_courtyard": "warning",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
-        "silk_over_copper": "warning",
-        "silk_overlap": "warning",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
@@ -248,7 +248,7 @@
           "drill": 0.0
         }
       ],
-      "zones_allow_external_fillets": false
+      "zones_allow_external_fillets": true
     },
     "ipc2581": {
       "bom_rev": "",
@@ -1222,7 +1222,7 @@
         "uuid": "54da868b-1c35-4bf3-8139-b819fd52e26e"
       }
     ],
-    "used_designators": "#PWR103-104,R11,U37-38",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
