@@ -9606,8 +9606,14 @@
 			(uuid "440dac79-c294-43dd-82cf-b49ccdcc0790")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C16")
 					(unit 1)
 				)
@@ -9684,8 +9690,14 @@
 			(uuid "a85169c2-c948-45d0-bcc6-330ed40c8254")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#FLG010")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#FLG010")
 					(unit 1)
 				)
@@ -9812,7 +9824,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C54935091 "
+		(property "LCSC" "C54935091"
 			(at 320.04 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -9827,8 +9839,14 @@
 			(uuid "4ade73d8-00d1-4aa8-8d76-a70c4b764757")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U6")
 					(unit 1)
 				)
@@ -9979,8 +9997,14 @@
 			(uuid "18304671-932d-4045-b6d4-ea92fb8369fe")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "RF2")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "RF2")
 					(unit 1)
 				)
@@ -10057,8 +10081,14 @@
 			(uuid "d91807c4-ee71-46d1-95b3-f1868e8433c5")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#FLG04")
 					(unit 1)
 				)
@@ -10134,8 +10164,14 @@
 			(uuid "4b2c6a69-0aa2-417b-9d13-7e9f2543ba36")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR094")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR094")
 					(unit 1)
 				)
@@ -10258,8 +10294,14 @@
 			(uuid "f146bc15-b4a0-478b-9708-52a80ccb5418")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "R2")
 					(unit 1)
 				)
@@ -10342,6 +10384,17 @@
 				)
 			)
 		)
+		(property "RotOffset" "90"
+			(at 247.65 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "586dcc06-3aff-40c9-9a00-de3cf00e8c18")
 		)
@@ -10355,8 +10408,14 @@
 			(uuid "064bbe23-0e80-42cd-b531-845a0bfffe87")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "J8")
 					(unit 1)
 				)
@@ -10465,8 +10524,14 @@
 			(uuid "879610b8-187e-45ae-a68f-e5602f3f32b6")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U1")
 					(unit 1)
 				)
@@ -10542,8 +10607,14 @@
 			(uuid "703b61a2-eda0-418c-9c44-c0612d6f2abc")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR032")
 					(unit 1)
 				)
@@ -10619,8 +10690,14 @@
 			(uuid "a14701e9-421a-4adf-b6d5-e6350367b559")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR0721")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR0721")
 					(unit 1)
 				)
@@ -10698,8 +10775,14 @@
 			(uuid "22875e22-4f47-4aff-8f59-35f12449fbb1")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR0811")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR0811")
 					(unit 1)
 				)
@@ -10842,8 +10925,14 @@
 			(uuid "d19ce258-1dbd-4095-8a2c-545d4c64dd20")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "CN1")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "CN1")
 					(unit 1)
 				)
@@ -10919,8 +11008,14 @@
 			(uuid "1db09685-031b-4514-b67d-1f824f87c611")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR091")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR091")
 					(unit 1)
 				)
@@ -10934,8 +11029,8 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "14634510-510e-44ff-a3e1-1715f8fa1bc3")
@@ -10995,8 +11090,14 @@
 			)
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "N2")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "N2")
 					(unit 1)
 				)
@@ -11085,8 +11186,14 @@
 			(uuid "9909c0a0-91ae-4d99-9bd4-40a7944dfb22")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "R8")
 					(unit 1)
 				)
@@ -11162,8 +11269,14 @@
 			(uuid "c9bad076-85a5-4fe9-be88-3b9a9c0336a8")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR014")
 					(unit 1)
 				)
@@ -11287,8 +11400,14 @@
 			(uuid "b404fb53-95bd-4ad7-9c82-b2f17c728738")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C15")
 					(unit 1)
 				)
@@ -11366,8 +11485,14 @@
 			(uuid "a500647c-dac7-46b1-9bcc-570613f01834")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR011")
 					(unit 1)
 				)
@@ -11456,8 +11581,14 @@
 			(uuid "28555fd2-cd9f-4dd7-b349-0d1c3c494322")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "R11")
 					(unit 1)
 				)
@@ -11599,8 +11730,14 @@
 			(uuid "12bb5b20-af63-4ff1-9e81-41555e84b7c3")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "J2")
 					(unit 1)
 				)
@@ -11724,8 +11861,14 @@
 			(uuid "9a1e0e94-3b31-4905-838e-d3e6c54bd656")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C1")
 					(unit 1)
 				)
@@ -11801,8 +11944,14 @@
 			(uuid "dc01b80f-1634-4472-986c-547d5dd9aa3a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR06")
 					(unit 1)
 				)
@@ -11926,8 +12075,14 @@
 			(uuid "cb35de89-fbe3-4fd0-9565-6761c1939ed3")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "R3")
 					(unit 1)
 				)
@@ -12051,8 +12206,14 @@
 			(uuid "72bacb71-e5d2-41e1-94d1-93092f755e99")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C17")
 					(unit 1)
 				)
@@ -12128,8 +12289,14 @@
 			(uuid "73c3b0d7-2d04-40f0-b539-3d3f90e85d9d")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR020")
 					(unit 1)
 				)
@@ -12205,8 +12372,14 @@
 			(uuid "8c732386-fea0-43ed-9d64-e08b078eafa1")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR026")
 					(unit 1)
 				)
@@ -12283,8 +12456,14 @@
 			(uuid "367e2046-3187-455e-91eb-f42539da2586")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#FLG01")
 					(unit 1)
 				)
@@ -12361,8 +12540,14 @@
 			(uuid "d1bc468b-e748-4c58-a6f7-0458b923da73")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR0809")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR0809")
 					(unit 1)
 				)
@@ -12486,8 +12671,14 @@
 			(uuid "f7fc3987-3924-40a3-8ba3-6260d244aefe")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C18")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C18")
 					(unit 1)
 				)
@@ -12577,8 +12768,14 @@
 			(uuid "435cc766-d023-4dca-873d-23a6d638fc30")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "D6")
 					(unit 1)
 				)
@@ -12654,8 +12851,14 @@
 			(uuid "180af923-49f6-4286-a8a6-128e3139463b")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR084")
 					(unit 1)
 				)
@@ -12731,8 +12934,14 @@
 			(uuid "30a8f3b1-be10-4a32-a4f4-7f45729ccc1f")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR012")
 					(unit 1)
 				)
@@ -12808,8 +13017,14 @@
 			(uuid "a246a749-21e8-40ae-a271-b47b6b98df61")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR03")
 					(unit 1)
 				)
@@ -12886,8 +13101,14 @@
 			(uuid "a7b6e192-6289-42f3-b221-38cf2a2d87d2")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR050")
 					(unit 1)
 				)
@@ -12976,8 +13197,14 @@
 			(uuid "a9655dae-ad16-4324-b170-eb8e9962763e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "R9")
 					(unit 1)
 				)
@@ -13053,8 +13280,14 @@
 			(uuid "2fcf4b50-131b-4cb3-9618-da208d57187d")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR02")
 					(unit 1)
 				)
@@ -13132,8 +13365,14 @@
 			(uuid "8e2caceb-fb5d-4ae0-aaf0-a74972355c85")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "H2")
 					(unit 1)
 				)
@@ -13278,8 +13517,14 @@
 			(uuid "d4e6d86a-301d-4852-81c4-f4208093870e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U4")
 					(unit 1)
 				)
@@ -13355,8 +13600,14 @@
 			(uuid "2e6d060c-b630-402e-8a8a-c7eee240ec5e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR030")
 					(unit 1)
 				)
@@ -13465,8 +13716,14 @@
 			(uuid "27cf2ed4-9fe1-4e3a-9894-803042647725")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "TR1")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "TR1")
 					(unit 1)
 				)
@@ -13496,7 +13753,7 @@
 				)
 			)
 		)
-		(property "Value" "Earth"
+		(property "Value" "Earth2"
 			(at 372.11 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13543,8 +13800,14 @@
 			(uuid "dd54f1c5-db76-4942-b555-d0809e20843e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR023")
 					(unit 1)
 				)
@@ -13635,8 +13898,14 @@
 			(uuid "ef68958b-ba7e-478c-930e-e242c4d29807")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "R34")
 					(unit 1)
 				)
@@ -13714,8 +13983,14 @@
 			(uuid "85745c9a-4b69-4761-87f9-013ea1b3183c")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR0836")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR0836")
 					(unit 1)
 				)
@@ -13792,8 +14067,14 @@
 			(uuid "523bda36-52e8-43b9-bed8-fe5ee6bb2f58")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#FLG011")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#FLG011")
 					(unit 1)
 				)
@@ -13869,8 +14150,14 @@
 			(uuid "1fcbc2e7-a361-4fed-9e85-862572a13c85")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR031")
 					(unit 1)
 				)
@@ -13946,8 +14233,14 @@
 			(uuid "4a1d313f-36ac-4ee4-9ec8-8e1ee5ba86bd")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR015")
 					(unit 1)
 				)
@@ -14024,8 +14317,14 @@
 			(uuid "48fa4636-6552-46d1-92b1-bfeae1186791")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR0812")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR0812")
 					(unit 1)
 				)
@@ -14147,8 +14446,14 @@
 			(uuid "94b2923b-8896-4677-a2e8-ca1d27fce75a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C14")
 					(unit 1)
 				)
@@ -14272,8 +14577,14 @@
 			(uuid "8aa14173-4769-4536-920d-4a42f4da4460")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "R4")
 					(unit 1)
 				)
@@ -14415,8 +14726,14 @@
 			(uuid "07d0d0bc-3b0b-452a-b82b-38f28cbae952")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "J1")
 					(unit 1)
 				)
@@ -14492,8 +14809,14 @@
 			(uuid "92e8cb6d-2af8-45bd-b616-40eae9aaff86")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR029")
 					(unit 1)
 				)
@@ -14611,6 +14934,17 @@
 				)
 			)
 		)
+		(property "RotOffset" "90"
+			(at 93.98 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "6eaa2ab7-395c-4aeb-adab-3e03bd0d4585")
 		)
@@ -14630,8 +14964,14 @@
 			(uuid "b52effec-e5dd-4de5-bd83-2642e30427f2")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U10")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U10")
 					(unit 1)
 				)
@@ -14753,8 +15093,14 @@
 			(uuid "2322f19b-8fa5-41e5-b601-70695044060e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C13")
 					(unit 1)
 				)
@@ -14885,8 +15231,14 @@
 			(uuid "2b731135-fea8-459e-92ad-79e489b951eb")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U3")
 					(unit 1)
 				)
@@ -14916,7 +15268,7 @@
 				)
 			)
 		)
-		(property "Value" "Earth"
+		(property "Value" "Earth4"
 			(at 372.11 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14963,8 +15315,14 @@
 			(uuid "69f59bab-b39c-4abe-b8ab-6c08026e7d65")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR022")
 					(unit 1)
 				)
@@ -14994,7 +15352,7 @@
 				)
 			)
 		)
-		(property "Value" "Earth"
+		(property "Value" "Earth1"
 			(at 339.09 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15041,8 +15399,14 @@
 			(uuid "c20ec35d-cb3d-4dad-bb9f-2791c5459274")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR024")
 					(unit 1)
 				)
@@ -15119,8 +15483,14 @@
 			(uuid "837a9fee-0e81-42f6-84e8-2fc7b4955bb7")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR01")
 					(unit 1)
 				)
@@ -15197,8 +15567,14 @@
 			(uuid "587e3837-b303-459f-9a96-eddb5263d2da")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR035")
 					(unit 1)
 				)
@@ -15275,8 +15651,14 @@
 			(uuid "8e1bc8f0-7c09-4ef1-9f9a-45c3ea1b3502")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR068")
 					(unit 1)
 				)
@@ -15367,8 +15749,14 @@
 			(uuid "d8763615-4cd1-4e69-9c22-498a1c5df9d1")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "R13")
 					(unit 1)
 				)
@@ -15495,7 +15883,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C54935091 "
+		(property "LCSC" "C54935091"
 			(at 320.04 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -15510,8 +15898,14 @@
 			(uuid "0ede52ea-7a01-4bc9-aee6-1ea6807f6050")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U7")
 					(unit 1)
 				)
@@ -15587,8 +15981,14 @@
 			(uuid "97b688a3-e162-4849-ac0a-4d3a9453b1c2")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR095")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR095")
 					(unit 1)
 				)
@@ -15665,8 +16065,14 @@
 			(uuid "c641f63f-b5ca-46d3-8560-f3b335ebacf5")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR0722")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR0722")
 					(unit 1)
 				)
@@ -15756,8 +16162,14 @@
 			(uuid "4f0e0764-564c-486f-aebd-e37ee22baa6f")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "D5")
 					(unit 1)
 				)
@@ -15881,8 +16293,14 @@
 			(uuid "8fb37664-f60d-45ab-a077-e4cd4f99ed4b")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C21")
 					(unit 1)
 				)
@@ -16022,6 +16440,17 @@
 				)
 			)
 		)
+		(property "RotOffset" "90"
+			(at 226.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "d567bd59-3693-4319-9cd8-c04f2ef4bbe8")
 		)
@@ -16053,8 +16482,14 @@
 			(uuid "9e0e74f2-3f40-4109-8214-c41c674c2108")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U11")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U11")
 					(unit 1)
 				)
@@ -16144,8 +16579,14 @@
 			(uuid "cbb8db86-e6bc-4653-bddb-df700953a3fd")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "D2")
 					(unit 1)
 				)
@@ -16223,8 +16664,14 @@
 			(uuid "5ab59914-11b4-4088-9415-f4716e4724d3")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "H1")
 					(unit 1)
 				)
@@ -16333,8 +16780,14 @@
 			(uuid "f0503bd4-57e8-4f17-9e53-1f878e87e84c")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "TR2")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "TR2")
 					(unit 1)
 				)
@@ -16411,8 +16864,14 @@
 			(uuid "f199f2cc-d150-4a32-b9aa-1200290890fd")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR025")
 					(unit 1)
 				)
@@ -16490,8 +16949,14 @@
 			(uuid "93307712-2d0e-477a-bc0d-021366f50083")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#FLG06")
 					(unit 1)
 				)
@@ -16615,8 +17080,14 @@
 			(uuid "7ff2306b-ed36-40bd-abd5-7c2a6b7a41dc")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C20")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C20")
 					(unit 1)
 				)
@@ -16739,8 +17210,14 @@
 			(uuid "e0c12b2e-19dd-4fc3-aefe-214e7c1dd439")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "L2")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "L2")
 					(unit 1)
 				)
@@ -16817,8 +17294,14 @@
 			(uuid "787e3267-6ea0-4752-b532-65db8eb120fe")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR027")
 					(unit 1)
 				)
@@ -16895,8 +17378,14 @@
 			(uuid "fa54b0b4-e2c8-48b4-be25-0483900c0f77")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR016")
 					(unit 1)
 				)
@@ -16987,8 +17476,14 @@
 			(uuid "95e894e8-8abd-433b-83f4-fe56a814940a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "R35")
 					(unit 1)
 				)
@@ -17064,8 +17559,14 @@
 			(uuid "4848103a-8411-46e1-a50d-6e629bd09226")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#FLG09")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#FLG09")
 					(unit 1)
 				)
@@ -17142,8 +17643,14 @@
 			(uuid "d7d691ad-a2a4-4eb9-ac4f-795ce4badc89")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR09")
 					(unit 1)
 				)
@@ -17234,8 +17741,14 @@
 			(uuid "42c296ea-b412-4a65-bcdf-67318bafc916")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "R12")
 					(unit 1)
 				)
@@ -17360,8 +17873,14 @@
 			(uuid "fac215af-a9e7-4cea-94e7-75a6278b9c34")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C3")
 					(unit 1)
 				)
@@ -17438,8 +17957,14 @@
 			(uuid "e5cfcc67-b0a9-4132-ab77-5914271bf641")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR017")
 					(unit 1)
 				)
@@ -17516,8 +18041,14 @@
 			(uuid "91ad1ef1-61b2-4b0f-a0ee-1a2ee7290f0e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#FLG05")
 					(unit 1)
 				)
@@ -17641,8 +18172,14 @@
 			(uuid "107eaeb9-1c82-4901-b2f5-053f11bfc91e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C29")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C29")
 					(unit 1)
 				)
@@ -17719,8 +18256,14 @@
 			(uuid "43094e87-23af-4e4c-b642-978e7870eb21")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR0810")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR0810")
 					(unit 1)
 				)
@@ -17796,8 +18339,14 @@
 			(uuid "84751261-c46d-42c6-9383-eed66b47d06f")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR056")
 					(unit 1)
 				)
@@ -17827,7 +18376,7 @@
 				)
 			)
 		)
-		(property "Value" "Earth"
+		(property "Value" "Earth3"
 			(at 339.09 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17874,8 +18423,14 @@
 			(uuid "5f766188-38f6-47de-b6c9-2bd2334cf481")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR019")
 					(unit 1)
 				)
@@ -17969,8 +18524,14 @@
 			(uuid "6c8661a1-7c38-4c2d-90f4-b629eeb911ca")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C5")
 					(unit 1)
 				)
@@ -18046,8 +18607,14 @@
 			(uuid "ef082e07-6fdf-4306-a8fe-495b993bfdcd")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#FLG08")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#FLG08")
 					(unit 1)
 				)
@@ -18124,8 +18691,14 @@
 			(uuid "7db8f3f4-4ccd-4cde-ac7a-cd31075870e2")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR0718")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR0718")
 					(unit 1)
 				)
@@ -18278,8 +18851,14 @@
 			(uuid "e6549970-c334-41cf-b769-f237fe9eb1fb")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U36")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U36")
 					(unit 1)
 				)
@@ -18401,8 +18980,14 @@
 			(uuid "743cae45-5de0-4d2e-9713-fc41fe1d2b04")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C11")
 					(unit 1)
 				)
@@ -18478,8 +19063,14 @@
 			(uuid "5bba6260-189a-4c76-82ab-3d0fc0b27459")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR010")
 					(unit 1)
 				)
@@ -18556,8 +19147,14 @@
 			(uuid "3371a855-49b6-44a8-ab38-3903ca489928")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#FLG07")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#FLG07")
 					(unit 1)
 				)
@@ -18634,8 +19231,14 @@
 			(uuid "ca373610-aea3-4dba-90af-ce8c15b6f864")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR08")
 					(unit 1)
 				)
@@ -18758,8 +19361,14 @@
 			(uuid "9acab0cd-8030-46db-bcfa-b848156a35bc")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "L3")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "L3")
 					(unit 1)
 				)
@@ -18853,8 +19462,14 @@
 			(uuid "8baab53e-54af-461d-9c9f-89ee9b849b5d")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C7")
 					(unit 1)
 				)
@@ -18994,6 +19609,17 @@
 				)
 			)
 		)
+		(property "RotOffset" "90"
+			(at 226.06 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "cd839520-9e1d-4cc2-853e-85b67608c37d")
 		)
@@ -19025,8 +19651,14 @@
 			(uuid "17d5e6db-7fcd-487f-8269-1102a43821a9")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U8")
 					(unit 1)
 				)
@@ -19180,8 +19812,14 @@
 			(uuid "521cbb8f-047c-4120-a5b4-57f72b25cde2")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U35")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U35")
 					(unit 1)
 				)
@@ -19332,8 +19970,14 @@
 			(uuid "43857672-4856-44b6-9c89-477065eec117")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "RF1")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "RF1")
 					(unit 1)
 				)
@@ -19458,8 +20102,14 @@
 			(uuid "49a7e47a-d92d-437e-8e9a-63eb7b8a1067")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C4")
 					(unit 1)
 				)
@@ -19536,8 +20186,14 @@
 			(uuid "0ab17e55-9810-4178-bb57-9cbf1c40e0fe")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR0720")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR0720")
 					(unit 1)
 				)
@@ -19613,8 +20269,14 @@
 			(uuid "be2bda4c-5441-4151-bb02-64ceb79a5913")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR083")
 					(unit 1)
 				)
@@ -19692,8 +20354,14 @@
 			(uuid "48d46063-d96b-4429-b078-6d75fcd2b692")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "H3")
 					(unit 1)
 				)
@@ -19817,8 +20485,14 @@
 			(uuid "e36698af-3407-4a5e-8e0e-a9a1a11c71b6")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C22")
 					(unit 1)
 				)
@@ -19894,8 +20568,14 @@
 			(uuid "4db7506b-743b-4104-b78d-00b58b59fefb")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR021")
 					(unit 1)
 				)
@@ -19971,8 +20651,14 @@
 			(uuid "6388bc43-5f3a-4d2c-b735-97cf26ae2151")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR0803")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR0803")
 					(unit 1)
 				)
@@ -20049,8 +20735,14 @@
 			(uuid "7b8bb7df-c1ff-4c57-9b2b-812e5689c55d")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#FLG02")
 					(unit 1)
 				)
@@ -20126,8 +20818,14 @@
 			(uuid "d2a4dd5e-a3b0-4cf6-92d6-d68d99ae96bb")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#FLG012")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#FLG012")
 					(unit 1)
 				)
@@ -20203,8 +20901,14 @@
 			(uuid "3a3eec71-5b5b-4e38-b919-d9c2a0ff8ae1")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR013")
 					(unit 1)
 				)
@@ -20335,8 +21039,14 @@
 			(uuid "944b527f-5d27-442d-bf1e-c209fa6dc607")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U5")
 					(unit 1)
 				)
@@ -20414,8 +21124,14 @@
 			(uuid "fa6f2ba2-6718-4365-9a19-2b81b593c974")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR05")
 					(unit 1)
 				)
@@ -20540,8 +21256,14 @@
 			(uuid "242dea7d-729d-41ff-84a0-7f756f8eaf7f")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C2")
 					(unit 1)
 				)
@@ -20665,8 +21387,14 @@
 			(uuid "aa48f021-4eea-4cf7-bd05-62bb35e5019e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C23")
 					(unit 1)
 				)
@@ -20788,8 +21516,14 @@
 			(uuid "c2b4e4d8-daf7-478a-a05c-1fa13d7ee4df")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C6")
 					(unit 1)
 				)
@@ -20898,8 +21632,14 @@
 			(uuid "92466f3e-557c-4d6d-aa94-823ca3ef2a27")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U2")
 					(unit 1)
 				)
@@ -20975,8 +21715,14 @@
 			(uuid "86cf2d4a-eea5-4bff-a539-273f159745cf")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR0719")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR0719")
 					(unit 1)
 				)
@@ -21118,8 +21864,14 @@
 			(uuid "e2c716a8-f3f6-495f-9b68-23766290cf8e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "J3")
 					(unit 1)
 				)
@@ -21196,8 +21948,14 @@
 			(uuid "f040dc03-660f-4601-94bf-0ed7cf5f2c3c")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#FLG03")
 					(unit 1)
 				)
@@ -21320,8 +22078,14 @@
 			(uuid "c8999e7d-18a6-4eb5-85f7-531cab494758")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "R1")
 					(unit 1)
 				)
@@ -21399,8 +22163,14 @@
 			(uuid "6614fdc1-d20b-4c03-8cc7-39ce0fb86f7b")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "H4")
 					(unit 1)
 				)
@@ -21476,8 +22246,14 @@
 			(uuid "49730fe5-9ec6-4f40-bbfb-257c91b4a26a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR033")
 					(unit 1)
 				)
@@ -21554,8 +22330,14 @@
 			(uuid "8660ffb7-c7f2-4299-8e58-e0e1e9faa681")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "#PWR028")
 					(unit 1)
 				)
@@ -21673,6 +22455,17 @@
 				)
 			)
 		)
+		(property "RotOffset" "90"
+			(at 93.98 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "4f10b533-4f2d-4fec-8164-4341d38d7369")
 		)
@@ -21692,8 +22485,14 @@
 			(uuid "7388b4f8-6da0-406c-9385-085d583234fa")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "U12")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "U12")
 					(unit 1)
 				)
@@ -21783,8 +22582,14 @@
 			(uuid "385d8b1b-1394-483c-96b8-85e9261fb97a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "D1")
 					(unit 1)
 				)
@@ -21908,12 +22713,24 @@
 			(uuid "3e0632d1-be8f-406c-847b-300cca6c42f5")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_project"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/29610804-27fa-40b9-8464-39918c0a13ef"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+			(project "Half_Bridge_Board_project"
+				(path "/83597f22-4ec3-415d-8c2d-b2d593e055a0"
 					(reference "C24")
 					(unit 1)
 				)
 			)
 		)
 	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )
