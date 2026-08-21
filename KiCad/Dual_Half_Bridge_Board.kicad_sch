@@ -14,16 +14,6 @@
 	(lib_symbols)
 	(wire
 		(pts
-			(xy 161.29 92.71) (xy 168.91 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b6dd1e1-83fd-4015-a2f5-da97da5fe3e4")
-	)
-	(wire
-		(pts
 			(xy 222.25 106.68) (xy 229.87 106.68)
 		)
 		(stroke
@@ -44,26 +34,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 92.71) (xy 107.95 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3efb7fa7-2a98-4d94-8035-485fbf2e3976")
-	)
-	(wire
-		(pts
-			(xy 101.6 120.65) (xy 107.95 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59c7303f-630c-4a5d-93ff-6aca9f157a6f")
-	)
-	(wire
-		(pts
 			(xy 222.25 120.65) (xy 229.87 120.65)
 		)
 		(stroke
@@ -71,26 +41,6 @@
 			(type default)
 		)
 		(uuid "6d861726-cc8f-41bb-86e9-3fad9788ebb3")
-	)
-	(wire
-		(pts
-			(xy 161.29 106.68) (xy 168.91 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75ce1364-33ba-4ef4-a85d-2599833d393b")
-	)
-	(wire
-		(pts
-			(xy 101.6 106.68) (xy 107.95 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab83e5b6-1f35-482f-9c55-1255eb3e772c")
 	)
 	(wire
 		(pts
@@ -104,16 +54,6 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 120.65) (xy 294.64 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de50e76d-e59f-493f-9e56-d893884881c9")
-	)
-	(wire
-		(pts
 			(xy 287.02 92.71) (xy 294.64 92.71)
 		)
 		(stroke
@@ -121,28 +61,6 @@
 			(type default)
 		)
 		(uuid "e8725355-b74e-4598-ba60-bfea130495fe")
-	)
-	(wire
-		(pts
-			(xy 161.29 120.65) (xy 168.91 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eff87b34-7f2e-4ddd-a004-b7efd2478e8c")
-	)
-	(label "SN"
-		(at 168.91 106.68 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "0158c09e-1d3a-4672-b16d-13499930b086")
 	)
 	(label "PWM_H"
 		(at 222.25 106.68 180)
@@ -156,18 +74,6 @@
 		)
 		(uuid "03bbfea7-493f-470a-bcfe-4e46f492ea45")
 	)
-	(label "PGND"
-		(at 168.91 120.65 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "091d614d-8a13-422b-90ff-387a534e3ba0")
-	)
 	(label "EN"
 		(at 222.25 92.71 180)
 		(effects
@@ -179,42 +85,6 @@
 			(justify right bottom)
 		)
 		(uuid "1463e3fd-55ed-4e58-8896-4ecc11aca5a2")
-	)
-	(label "PGND"
-		(at 294.64 120.65 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "44a16137-160f-45e2-9dcf-8be7945d2c4b")
-	)
-	(label "PWM_H"
-		(at 101.6 106.68 180)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify right bottom)
-		)
-		(uuid "46b6459d-9fe0-42be-9280-14f3005cb1eb")
-	)
-	(label "+VDC"
-		(at 168.91 92.71 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "4ac3529b-93ab-412a-ac65-d2e0e17b23bf")
 	)
 	(label "PWM_L"
 		(at 222.25 120.65 180)
@@ -228,18 +98,6 @@
 		)
 		(uuid "4ac82662-51b7-41f7-b9e2-57bad02d18c7")
 	)
-	(label "PWM_L"
-		(at 101.6 120.65 180)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify right bottom)
-		)
-		(uuid "ac07cf76-b094-4694-88ee-058950ffb7cc")
-	)
 	(label "+VDC"
 		(at 294.64 92.71 0)
 		(effects
@@ -252,18 +110,6 @@
 		)
 		(uuid "cfd407f6-6164-4fdb-98d0-f5b76b9b2f50")
 	)
-	(label "EN"
-		(at 101.6 92.71 180)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify right bottom)
-		)
-		(uuid "d149852a-54f5-4491-b069-195de4d0f6f6")
-	)
 	(label "SN"
 		(at 294.64 106.68 0)
 		(effects
@@ -275,116 +121,6 @@
 			(justify left bottom)
 		)
 		(uuid "f96f5106-cbf2-4bf2-932a-b48ff60f62aa")
-	)
-	(sheet
-		(at 107.95 85.09)
-		(size 53.34 57.15)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "29610804-27fa-40b9-8464-39918c0a13ef")
-		(property "Sheetname" "Half_Bridge_Board"
-			(at 107.95 83.7434 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Arial")
-					(size 2.54 2.54)
-					(thickness 0.254)
-					(bold yes)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Half_Bridge_Board.kicad_sch"
-			(at 107.95 142.8246 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "+VDC" bidirectional
-			(at 161.29 92.71 0)
-			(uuid "36472f9a-2c42-4abf-827a-66de9a8662eb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SN" bidirectional
-			(at 161.29 106.68 0)
-			(uuid "35c0e3d8-88c6-416b-9b09-dd399b766479")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PGND" bidirectional
-			(at 161.29 120.65 0)
-			(uuid "4af1548d-ef45-4375-8b14-e337935e5335")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "EN" input
-			(at 107.95 92.71 180)
-			(uuid "1196f7a7-b2b6-4378-b763-3a57f28257c6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PWM_H" input
-			(at 107.95 106.68 180)
-			(uuid "c2670b69-ca15-47e3-bd14-b5c381f68c10")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PWM_L" input
-			(at 107.95 120.65 180)
-			(uuid "a5def886-c17a-496c-8a9f-d042c2f83a94")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "Dual_Half_Bridge_Board"
-				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e"
-					(page "2")
-				)
-			)
-		)
 	)
 	(sheet
 		(at 229.87 85.09)
@@ -437,16 +173,6 @@
 				(justify right)
 			)
 		)
-		(pin "PGND" input
-			(at 287.02 120.65 0)
-			(uuid "7102d73f-f389-4fc2-b342-fbd66e2d3262")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "EN" input
 			(at 229.87 92.71 180)
 			(uuid "34138a2d-d36b-4b97-a524-a88b7be285fa")
@@ -489,7 +215,7 @@
 			)
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e"
 					(page "3")
 				)

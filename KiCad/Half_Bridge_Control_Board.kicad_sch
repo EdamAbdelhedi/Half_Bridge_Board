@@ -391,6 +391,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_02x02_Counter_Clockwise"
 			(pin_names
 				(offset 1.016)
@@ -5480,6 +5603,17 @@
 		)
 		(uuid "82234d5f-cc12-4d03-87b4-495eaba63dbd")
 	)
+	(text "The exposed thermal pad, if used, must be\nconnected as a secondary ground or left\nelectrically open."
+		(exclude_from_sim no)
+		(at 44.704 368.808 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "960a0d0f-372b-4dc6-89b0-7a51887868b9")
+	)
 	(text "Vin max = 600 V\nVHigh max = @{round(600 * ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/99a62ab6-5399-4446-8d6d-66fbbeb7a467:Value} / (${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/2199bdb5-6398-43b7-8a0a-8aff26f5661d:Value} + ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/f0fcfa3c-d637-49f0-a351-a77ead41af8b:Value} + ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/a5614fc7-be3c-42a0-b28d-69eb4a43c9e6:Value} + ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/99a62ab6-5399-4446-8d6d-66fbbeb7a467:Value} + ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/6545e440-6fcc-41ad-ad5a-5fd592cce8ce:Value}), 3)} V\nI = @{round(600 / (${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/2199bdb5-6398-43b7-8a0a-8aff26f5661d:Value} + ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/f0fcfa3c-d637-49f0-a351-a77ead41af8b:Value} + ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/a5614fc7-be3c-42a0-b28d-69eb4a43c9e6:Value} + ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/99a62ab6-5399-4446-8d6d-66fbbeb7a467:Value} + ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/6545e440-6fcc-41ad-ad5a-5fd592cce8ce:Value}) * 1000, 3)} mA\nP_R22 = @{round(${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/a5614fc7-be3c-42a0-b28d-69eb4a43c9e6:Value} * (600 / (${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/2199bdb5-6398-43b7-8a0a-8aff26f5661d:Value} + ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/f0fcfa3c-d637-49f0-a351-a77ead41af8b:Value} + ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/a5614fc7-be3c-42a0-b28d-69eb4a43c9e6:Value} + ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/99a62ab6-5399-4446-8d6d-66fbbeb7a467:Value} + ${/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68/6545e440-6fcc-41ad-ad5a-5fd592cce8ce:Value}))^2, 3)} W"
 		(exclude_from_sim no)
 		(at 209.55 122.174 0)
@@ -5499,6 +5633,17 @@
 			)
 		)
 		(uuid "ce5b23c5-a4e6-48f4-84a1-077cd99a9c07")
+	)
+	(text "Thermal pad is not a supply pin.\nIt can be left floating or connected to Vcc"
+		(exclude_from_sim no)
+		(at 142.24 230.378 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e42cfb9f-7b82-4e09-8027-3527a44927a0")
 	)
 	(junction
 		(at 29.21 161.29)
@@ -5561,6 +5706,12 @@
 		(uuid "2920bcb8-35c7-41ca-a991-7d031e5f8a1d")
 	)
 	(junction
+		(at 220.98 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2cb11a35-3922-4606-bbac-13d8acff02ad")
+	)
+	(junction
 		(at 224.79 237.49)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5583,6 +5734,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "333f1d2a-4a83-46f5-aad6-3893688da0d3")
+	)
+	(junction
+		(at 204.47 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33d8de05-89af-4c80-8798-de3d50905ff2")
 	)
 	(junction
 		(at 39.37 377.19)
@@ -5633,6 +5790,24 @@
 		(uuid "71232aec-a601-4556-b724-22d1522e2ec9")
 	)
 	(junction
+		(at 114.3 199.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71ac105a-dd4b-41e1-9492-ea0d8aad4c12")
+	)
+	(junction
+		(at 27.94 204.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7230dded-d3a8-4392-86f4-abebcbaf31eb")
+	)
+	(junction
+		(at 105.41 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "727cc395-ce78-481f-9c11-565d4e78250f")
+	)
+	(junction
 		(at 67.31 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5669,6 +5844,12 @@
 		(uuid "7eefd0f0-6cbe-4cd7-97ba-63997ec46e75")
 	)
 	(junction
+		(at 27.94 255.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8044a548-49ed-42f5-aecd-8322083b2f2a")
+	)
+	(junction
 		(at 64.77 246.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5681,10 +5862,10 @@
 		(uuid "85663dc6-c6c9-4488-a7f6-2274d4f293cc")
 	)
 	(junction
-		(at 27.94 255.27)
+		(at 242.57 248.92)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8aad6d08-b325-4bf9-8274-60a3042f38d8")
+		(uuid "8811e39c-bc38-4cdf-ae3f-3ec73f77c1b6")
 	)
 	(junction
 		(at 138.43 78.74)
@@ -5697,6 +5878,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94ec0d5e-78c0-4e8e-b20e-8636c83690c6")
+	)
+	(junction
+		(at 193.04 264.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "994cf1a9-d97c-4b94-85af-544fd70a277a")
 	)
 	(junction
 		(at 140.97 154.94)
@@ -5715,6 +5902,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a153a33d-0698-48f6-9e95-1dca7a4f799e")
+	)
+	(junction
+		(at 193.04 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a341c152-8cda-44a7-966d-4318db963c5f")
 	)
 	(junction
 		(at 224.79 189.23)
@@ -5753,16 +5946,16 @@
 		(uuid "b952a5b3-8fd6-406b-b526-c0009afb9ba8")
 	)
 	(junction
+		(at 114.3 250.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9c1dd74-ef79-45ba-8a1b-1ad3557d1521")
+	)
+	(junction
 		(at 26.67 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba0f439b-6fae-4437-aca1-dc17fb19a66f")
-	)
-	(junction
-		(at 243.84 248.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c22df57d-ba74-4c74-98ba-e84e05f1f76c")
 	)
 	(junction
 		(at 138.43 223.52)
@@ -5795,10 +5988,10 @@
 		(uuid "cd50a995-0752-42d1-bb58-88a62103f039")
 	)
 	(junction
-		(at 204.47 180.34)
+		(at 105.41 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d15e7d47-b4c8-4ae2-b76a-e49606ebc921")
+		(uuid "cfcb2d3c-8c95-4433-a601-45128b826928")
 	)
 	(junction
 		(at 97.79 245.11)
@@ -5819,16 +6012,16 @@
 		(uuid "d93b0dcc-ded1-4187-9f46-0c5d721af051")
 	)
 	(junction
-		(at 27.94 204.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dafb0cdc-3b8e-4038-91d1-7c5e2ac2e16c")
-	)
-	(junction
 		(at 100.33 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db4361a1-a156-46e5-8262-61a769414dcd")
+	)
+	(junction
+		(at 220.98 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db96611f-2bd6-4cf5-9955-a138636725ea")
 	)
 	(junction
 		(at 138.43 274.32)
@@ -5891,10 +6084,6 @@
 		(uuid "fa72db79-84fc-444b-99c6-d462ed674c2d")
 	)
 	(no_connect
-		(at 57.15 334.01)
-		(uuid "07d12f69-9969-49d4-a709-6404b9a527af")
-	)
-	(no_connect
 		(at 146.05 209.55)
 		(uuid "0ad7ffd5-4e5c-4848-bc18-99ca687c9418")
 	)
@@ -5921,10 +6110,6 @@
 	(no_connect
 		(at 146.05 260.35)
 		(uuid "35cba59f-75b4-47ac-9b31-cd724064fbd9")
-	)
-	(no_connect
-		(at 57.15 326.39)
-		(uuid "37c97404-db8d-44c7-a9a2-e502c7c68a5e")
 	)
 	(no_connect
 		(at 146.05 265.43)
@@ -5959,16 +6144,8 @@
 		(uuid "5eb7352a-f6c9-49da-8c27-331ce36ab93f")
 	)
 	(no_connect
-		(at 57.15 336.55)
-		(uuid "6602fb27-66ba-462d-8f76-8428b9678d17")
-	)
-	(no_connect
 		(at 71.12 91.44)
 		(uuid "680654bc-a658-4376-94db-791452e934d2")
-	)
-	(no_connect
-		(at 57.15 328.93)
-		(uuid "6ba614f5-2758-4ecc-bf27-76e14572db0a")
 	)
 	(no_connect
 		(at 189.23 134.62)
@@ -6035,14 +6212,6 @@
 		(uuid "d825e5b0-9c57-41f7-9788-3d96e95d2c99")
 	)
 	(no_connect
-		(at 57.15 331.47)
-		(uuid "d9d57909-ba83-42cf-b697-2fd6e409d412")
-	)
-	(no_connect
-		(at 57.15 339.09)
-		(uuid "e42c5031-49cf-46b3-9ecb-1bc55cf735a9")
-	)
-	(no_connect
 		(at 57.15 361.95)
 		(uuid "e920ab76-41f3-4167-a611-ba1d6372e7f7")
 	)
@@ -6084,6 +6253,16 @@
 		)
 		(uuid "03056826-bfda-4cb2-acf0-6f31ab9c1375")
 	)
+	(polyline
+		(pts
+			(xy 149.86 238.76) (xy 149.86 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0376c6c5-8e45-4928-840a-23699263e335")
+	)
 	(wire
 		(pts
 			(xy 143.51 88.9) (xy 143.51 104.14)
@@ -6093,6 +6272,26 @@
 			(type default)
 		)
 		(uuid "03a3d759-7f61-43f1-a44f-3e1d7aba42a3")
+	)
+	(wire
+		(pts
+			(xy 121.92 243.84) (xy 121.92 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "046b135b-88ab-4941-9dc2-7a9bed77d057")
+	)
+	(wire
+		(pts
+			(xy 220.98 134.62) (xy 220.98 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04b2fa99-3519-4ab0-8f22-0c37b1e7f286")
 	)
 	(wire
 		(pts
@@ -6146,7 +6345,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 205.74) (xy 215.9 207.01)
+			(xy 213.36 205.74) (xy 213.36 207.01)
 		)
 		(stroke
 			(width 0)
@@ -6173,6 +6372,16 @@
 			(type default)
 		)
 		(uuid "0804423c-bec4-41d8-9de5-97239560c2db")
+	)
+	(wire
+		(pts
+			(xy 105.41 114.3) (xy 105.41 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "081fffb3-0bf7-4d09-b126-fde7654de0c5")
 	)
 	(wire
 		(pts
@@ -6266,6 +6475,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 326.39) (xy 58.42 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0caeb1fe-a385-4719-ba96-102b2037bc00")
+	)
+	(wire
+		(pts
 			(xy 67.31 104.14) (xy 71.12 104.14)
 		)
 		(stroke
@@ -6273,6 +6492,36 @@
 			(type default)
 		)
 		(uuid "0d347c53-d1ad-4a54-be83-62f88a713e74")
+	)
+	(wire
+		(pts
+			(xy 121.92 193.04) (xy 121.92 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0eef646c-fb41-464b-82e5-05aeff2f3f3e")
+	)
+	(wire
+		(pts
+			(xy 220.98 212.09) (xy 220.98 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ef69d93-1faa-475d-9bcc-11b0e223885e")
+	)
+	(wire
+		(pts
+			(xy 220.98 204.47) (xy 220.98 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f90e668-c150-417b-9bd9-fa4cd9576a27")
 	)
 	(wire
 		(pts
@@ -6346,7 +6595,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 101.6) (xy 138.43 101.6)
+			(xy 93.98 101.6) (xy 105.41 101.6)
 		)
 		(stroke
 			(width 0)
@@ -6413,6 +6662,36 @@
 			(type default)
 		)
 		(uuid "1716f502-0ec1-4d69-8705-be5d60f32329")
+	)
+	(wire
+		(pts
+			(xy 220.98 127) (xy 220.98 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17f6846d-401e-435a-b475-038f64460543")
+	)
+	(polyline
+		(pts
+			(xy 151.13 237.49) (xy 149.86 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17fc622b-2937-4ed7-9f9c-d9b0dfddff15")
+	)
+	(wire
+		(pts
+			(xy 204.47 171.45) (xy 204.47 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1866a5fa-5dde-4cc9-b666-913b8b32e2e5")
 	)
 	(wire
 		(pts
@@ -6616,6 +6895,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 339.09) (xy 58.42 339.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29e68c14-2a11-427e-9c61-763f963e55b1")
+	)
+	(wire
+		(pts
 			(xy 114.3 137.16) (xy 114.3 134.62)
 		)
 		(stroke
@@ -6673,6 +6962,16 @@
 			(type default)
 		)
 		(uuid "30722587-a91a-4884-8706-e6bbe4a72199")
+	)
+	(wire
+		(pts
+			(xy 217.17 88.9) (xy 217.17 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3142a0ad-a01e-4001-8f8e-e284db440ed7")
 	)
 	(wire
 		(pts
@@ -6796,6 +7095,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 187.96) (xy 193.04 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "393270ad-c63a-4a47-9961-5e553772da97")
+	)
+	(wire
+		(pts
 			(xy 55.88 195.58) (xy 55.88 198.12)
 		)
 		(stroke
@@ -6836,7 +7145,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 177.8) (xy 204.47 180.34)
+			(xy 204.47 179.07) (xy 204.47 181.61)
 		)
 		(stroke
 			(width 0)
@@ -6906,6 +7215,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 251.46) (xy 243.84 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ce75a8b-e3ae-4dd3-a780-61667cef8bb1")
+	)
+	(wire
+		(pts
 			(xy 97.79 215.9) (xy 95.25 215.9)
 		)
 		(stroke
@@ -6923,6 +7242,16 @@
 			(type default)
 		)
 		(uuid "3dfc74f2-f501-4bf6-81b2-9693c3def228")
+	)
+	(wire
+		(pts
+			(xy 220.98 205.74) (xy 227.33 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e00ad96-5a5a-4640-a2a2-c8803d6464ff")
 	)
 	(wire
 		(pts
@@ -6946,6 +7275,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 170.18) (xy 214.63 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f12c77b-e837-4f51-9e3d-93bfa08c85b8")
+	)
+	(wire
+		(pts
 			(xy 135.89 222.25) (xy 135.89 223.52)
 		)
 		(stroke
@@ -6953,6 +7292,16 @@
 			(type default)
 		)
 		(uuid "3f94092f-129f-42d2-8840-6e53ae3ff03f")
+	)
+	(wire
+		(pts
+			(xy 57.15 328.93) (xy 58.42 328.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "408d53c4-3e3c-4e6a-a653-86684dcf026a")
 	)
 	(wire
 		(pts
@@ -6996,7 +7345,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 214.63) (xy 215.9 222.25)
+			(xy 213.36 214.63) (xy 213.36 222.25)
 		)
 		(stroke
 			(width 0)
@@ -7016,7 +7365,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 204.47) (xy 35.56 204.47)
+			(xy 27.94 204.47) (xy 38.1 204.47)
 		)
 		(stroke
 			(width 0)
@@ -7046,6 +7395,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 331.47) (xy 58.42 331.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4692e7d3-c54f-405a-b812-2bcc2539e8c1")
+	)
+	(wire
+		(pts
 			(xy 38.1 171.45) (xy 41.91 171.45)
 		)
 		(stroke
@@ -7063,6 +7422,16 @@
 			(type default)
 		)
 		(uuid "47e5142d-822b-4c63-9a12-8b05d145d408")
+	)
+	(wire
+		(pts
+			(xy 114.3 214.63) (xy 114.3 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "490fb826-b327-4d04-a789-10d8e1b6a35f")
 	)
 	(wire
 		(pts
@@ -7123,6 +7492,16 @@
 			(type default)
 		)
 		(uuid "4d0fb44e-5f2b-48f9-a06b-7c20e44cfbbc")
+	)
+	(wire
+		(pts
+			(xy 193.04 181.61) (xy 185.42 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d0fe0ff-4193-4fc5-bec2-451e51d9155d")
 	)
 	(wire
 		(pts
@@ -7236,16 +7615,6 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 264.16) (xy 261.62 269.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54609770-56f0-48ba-a1ba-872a5cb93c65")
-	)
-	(wire
-		(pts
 			(xy 110.49 247.65) (xy 110.49 245.11)
 		)
 		(stroke
@@ -7306,7 +7675,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 128.27) (xy 227.33 128.27)
+			(xy 209.55 128.27) (xy 220.98 128.27)
 		)
 		(stroke
 			(width 0)
@@ -7376,6 +7745,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 128.27) (xy 227.33 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ebf455f-bef8-4e4a-995b-425c655d36ad")
+	)
+	(wire
+		(pts
 			(xy 214.63 172.72) (xy 214.63 177.8)
 		)
 		(stroke
@@ -7393,6 +7772,16 @@
 			(type default)
 		)
 		(uuid "608b0f4d-96e0-420b-8a72-0555f04aa87c")
+	)
+	(wire
+		(pts
+			(xy 105.41 97.79) (xy 105.41 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61506aca-bbec-4587-84be-8ea4ec7a2106")
 	)
 	(wire
 		(pts
@@ -7614,6 +8003,16 @@
 		)
 		(uuid "6edd8673-ae32-4bf6-8f58-212d1abd391a")
 	)
+	(polyline
+		(pts
+			(xy 144.78 223.52) (xy 143.51 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f48d4a8-9a45-4961-849e-cd0af652fe68")
+	)
 	(wire
 		(pts
 			(xy 135.89 273.05) (xy 135.89 274.32)
@@ -7656,13 +8055,33 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 180.34) (xy 204.47 182.88)
+			(xy 114.3 193.04) (xy 114.3 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70e11887-ab94-4376-87d4-e0e532382279")
+	)
+	(wire
+		(pts
+			(xy 204.47 181.61) (xy 204.47 184.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7157d72d-9cd4-492e-8752-912118618c99")
+	)
+	(wire
+		(pts
+			(xy 193.04 264.16) (xy 207.01 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "728c036f-0d94-4008-974b-e354175c8fcc")
 	)
 	(wire
 		(pts
@@ -7736,6 +8155,26 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 270.51) (xy 193.04 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a92a4b9-ea8c-4ba8-8dde-b38c3de97239")
+	)
+	(polyline
+		(pts
+			(xy 142.24 223.52) (xy 143.51 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7af73723-649d-4bd6-80e8-a9a60505302e")
+	)
+	(wire
+		(pts
 			(xy 118.11 137.16) (xy 114.3 137.16)
 		)
 		(stroke
@@ -7783,6 +8222,16 @@
 			(type default)
 		)
 		(uuid "7db0b8f7-5d04-4f69-bb87-562611d1e57d")
+	)
+	(wire
+		(pts
+			(xy 71.12 334.01) (xy 71.12 332.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7df9001c-3254-45f3-aaae-ea4b1368814e")
 	)
 	(wire
 		(pts
@@ -7906,16 +8355,6 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 181.61) (xy 264.16 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8329a9cf-2661-47d5-b158-8f5129efd5d7")
-	)
-	(wire
-		(pts
 			(xy 20.32 151.13) (xy 20.32 173.99)
 		)
 		(stroke
@@ -7953,6 +8392,16 @@
 			(type default)
 		)
 		(uuid "850db6e4-26ac-4073-ad69-00c4e4dab982")
+	)
+	(wire
+		(pts
+			(xy 193.04 180.34) (xy 193.04 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85befa51-632e-4776-bc55-83b41ceb601a")
 	)
 	(wire
 		(pts
@@ -8126,7 +8575,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 190.5) (xy 204.47 191.77)
+			(xy 204.47 191.77) (xy 204.47 193.04)
 		)
 		(stroke
 			(width 0)
@@ -8153,6 +8602,16 @@
 			(type default)
 		)
 		(uuid "915dc484-5009-47b9-8b3d-639f9d56196e")
+	)
+	(wire
+		(pts
+			(xy 193.04 262.89) (xy 193.04 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91629755-be45-4374-83f2-a0f8b022fafd")
 	)
 	(wire
 		(pts
@@ -8276,16 +8735,6 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 170.18) (xy 204.47 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b8fd2b3-25fa-4f7b-bca7-02d6790e6ccb")
-	)
-	(wire
-		(pts
 			(xy 128.27 209.55) (xy 124.46 209.55)
 		)
 		(stroke
@@ -8346,6 +8795,26 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 102.87) (xy 105.41 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e45b768-e9e3-41da-9a4a-d539e91b5a09")
+	)
+	(wire
+		(pts
+			(xy 193.04 264.16) (xy 185.42 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f53bc9a-16ba-4e60-8869-edeccd290663")
+	)
+	(wire
+		(pts
 			(xy 243.84 259.08) (xy 234.95 259.08)
 		)
 		(stroke
@@ -8353,6 +8822,16 @@
 			(type default)
 		)
 		(uuid "9fe2f066-b807-4224-a65c-2b991a194d09")
+	)
+	(polyline
+		(pts
+			(xy 143.51 222.25) (xy 143.51 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fe993dd-b469-441c-9ca8-b2b88708f7d3")
 	)
 	(wire
 		(pts
@@ -8426,16 +8905,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 214.63) (xy 114.3 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3e9a082-4448-4c33-a9f1-fea6e7bfa0d0")
-	)
-	(wire
-		(pts
 			(xy 46.99 55.88) (xy 41.91 55.88)
 		)
 		(stroke
@@ -8476,6 +8945,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 243.84) (xy 114.3 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a53327e4-dec0-4826-bf6f-7cf74f48685f")
+	)
+	(wire
+		(pts
 			(xy 189.23 104.14) (xy 199.39 104.14)
 		)
 		(stroke
@@ -8503,6 +8982,16 @@
 			(type default)
 		)
 		(uuid "a74bfba3-d7e9-48bf-90b3-b036b5be0839")
+	)
+	(polyline
+		(pts
+			(xy 148.59 237.49) (xy 149.86 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a77760c9-fde0-4f6d-b90f-9313df143685")
 	)
 	(wire
 		(pts
@@ -8556,7 +9045,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 180.34) (xy 196.85 180.34)
+			(xy 204.47 181.61) (xy 193.04 181.61)
 		)
 		(stroke
 			(width 0)
@@ -8593,6 +9082,16 @@
 			(type default)
 		)
 		(uuid "b32b0b3e-780d-495e-ae1b-b9e41d428073")
+	)
+	(wire
+		(pts
+			(xy 105.41 99.06) (xy 130.81 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4d8af15-09f0-4e11-bad6-c0f4ca58a0b3")
 	)
 	(wire
 		(pts
@@ -8826,6 +9325,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 101.6) (xy 138.43 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2fd1d3c-9591-4e31-b4c4-96b290017251")
+	)
+	(wire
+		(pts
 			(xy 243.84 165.1) (xy 243.84 167.64)
 		)
 		(stroke
@@ -8846,7 +9355,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 255.27) (xy 41.91 255.27)
+			(xy 27.94 255.27) (xy 38.1 255.27)
 		)
 		(stroke
 			(width 0)
@@ -9026,7 +9535,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 99.06) (xy 130.81 99.06)
+			(xy 93.98 99.06) (xy 105.41 99.06)
 		)
 		(stroke
 			(width 0)
@@ -9176,6 +9685,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 336.55) (xy 58.42 336.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d35a5786-bdb8-4e3b-9ecf-9edf93595487")
+	)
+	(wire
+		(pts
 			(xy 135.89 134.62) (xy 153.67 134.62)
 		)
 		(stroke
@@ -9306,7 +9825,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 248.92) (xy 243.84 251.46)
+			(xy 242.57 248.92) (xy 242.57 251.46)
 		)
 		(stroke
 			(width 0)
@@ -9323,6 +9842,16 @@
 			(type default)
 		)
 		(uuid "e280bdf7-f28c-4979-98df-56253da69d14")
+	)
+	(wire
+		(pts
+			(xy 213.36 87.63) (xy 213.36 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e35306e9-c3c9-4662-ae46-4ddf54389899")
 	)
 	(wire
 		(pts
@@ -9366,16 +9895,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 264.16) (xy 200.66 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6a440e2-bc28-477f-8445-96d108af5518")
-	)
-	(wire
-		(pts
 			(xy 195.58 78.74) (xy 195.58 81.28)
 		)
 		(stroke
@@ -9416,7 +9935,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 248.92) (xy 243.84 248.92)
+			(xy 234.95 248.92) (xy 242.57 248.92)
 		)
 		(stroke
 			(width 0)
@@ -9426,7 +9945,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 205.74) (xy 227.33 205.74)
+			(xy 213.36 205.74) (xy 220.98 205.74)
 		)
 		(stroke
 			(width 0)
@@ -9453,6 +9972,16 @@
 			(type default)
 		)
 		(uuid "eada2bd8-0f08-483a-ae91-b9a646945da3")
+	)
+	(wire
+		(pts
+			(xy 242.57 248.92) (xy 243.84 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaf52e8e-d45d-4a5f-946e-e62261d026d8")
 	)
 	(wire
 		(pts
@@ -9613,6 +10142,16 @@
 			(type default)
 		)
 		(uuid "fc8d168f-672d-49d6-bfad-ea2344e1159b")
+	)
+	(wire
+		(pts
+			(xy 57.15 334.01) (xy 58.42 334.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcab72ea-facc-421b-b7af-7139335f82eb")
 	)
 	(wire
 		(pts
@@ -10457,7 +10996,7 @@
 		(uuid "3a8ac7d1-121a-4d97-a7d3-8206fe43eab2")
 	)
 	(label "V_{SN}"
-		(at 215.9 205.74 0)
+		(at 213.36 205.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10477,7 +11016,7 @@
 		(uuid "41237ee5-f1c9-41f1-9f64-d6e9a096c4f3")
 	)
 	(label "I_{SN}"
-		(at 200.66 264.16 0)
+		(at 185.42 264.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10637,7 +11176,7 @@
 		(uuid "9c0e9b4e-a3c6-4ac9-be9b-adf4540ebb2f")
 	)
 	(label "I_{High}"
-		(at 196.85 180.34 0)
+		(at 185.42 181.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10657,12 +11196,12 @@
 		(uuid "9ddd77a1-cd14-46f8-ac5a-d99b793d53e8")
 	)
 	(label "T1"
-		(at 35.56 204.47 0)
+		(at 38.1 204.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "a3148014-b19f-499b-ac92-d40a39cc1ff1")
 	)
@@ -10757,12 +11296,12 @@
 		(uuid "eb2366e6-f37b-4dce-b26e-193febe09218")
 	)
 	(label "T2"
-		(at 41.91 255.27 0)
+		(at 38.1 255.27 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ef3f7424-dbe3-4e5a-973d-86c96e391ac9")
 	)
@@ -10972,7 +11511,7 @@
 	)
 	(hierarchical_label "SN"
 		(shape input)
-		(at 261.62 264.16 180)
+		(at 261.62 269.24 180)
 		(effects
 			(font
 				(face "Arial")
@@ -10986,7 +11525,7 @@
 	)
 	(hierarchical_label "+VDC"
 		(shape input)
-		(at 264.16 181.61 180)
+		(at 264.16 186.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11259,7 +11798,7 @@
 			(justify right bottom)
 		)
 		(uuid "0093e0fe-1367-424b-bf25-73d632de2332")
-		(property "Classe d'Equipot" "pwm"
+		(property "Netclass" "pwm"
 			(at 75.5015 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11294,7 +11833,7 @@
 			(justify left bottom)
 		)
 		(uuid "00a8f004-2148-4611-844d-dc9c56614c41")
-		(property "Classe d'Equipot" "analog"
+		(property "Netclass" "analog"
 			(at 158.1785 257.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11329,7 +11868,7 @@
 			(justify left bottom)
 		)
 		(uuid "091a6383-1b48-4bf6-b321-65e04ee3bcbd")
-		(property "Classe d'Equipot" "analog"
+		(property "Netclass" "analog"
 			(at 158.1785 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11365,7 +11904,7 @@
 			(justify right bottom)
 		)
 		(uuid "135c93dc-d204-4606-a1da-56a7341b8b0e")
-		(property "Classe d'Equipot" "analog"
+		(property "Netclass" "analog"
 			(at 40.0685 252.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11401,7 +11940,7 @@
 			(justify left bottom)
 		)
 		(uuid "15025936-cc32-4c4c-91c4-707e02521cd9")
-		(property "Classe d'Equipot" "SN"
+		(property "Netclass" "SN"
 			(at 261.0485 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11436,7 +11975,7 @@
 			(justify left bottom)
 		)
 		(uuid "6a6c3233-0f71-4680-9015-240e6b14017b")
-		(property "Classe d'Equipot" "HV"
+		(property "Netclass" "HV"
 			(at 257.2385 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11472,7 +12011,7 @@
 			(justify left bottom)
 		)
 		(uuid "89af9c15-73a7-45ac-8b9a-930a445c47bb")
-		(property "Classe d'Equipot" "CMD"
+		(property "Netclass" "CMD"
 			(at 46.4185 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11507,7 +12046,7 @@
 			(justify left bottom)
 		)
 		(uuid "a227b3bc-f243-4f60-a9ad-7aea97f5fc67")
-		(property "Classe d'Equipot" "i2c"
+		(property "Netclass" "i2c"
 			(at 61.6585 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11542,7 +12081,7 @@
 			(justify left bottom)
 		)
 		(uuid "c6282240-ff5e-48f0-ac60-7f1ea09e4319")
-		(property "Classe d'Equipot" "i2c"
+		(property "Netclass" "i2c"
 			(at 118.8085 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11577,7 +12116,7 @@
 			(justify right bottom)
 		)
 		(uuid "e19cf3e5-7463-49c8-bd46-273f713ef74e")
-		(property "Classe d'Equipot" "analog"
+		(property "Netclass" "analog"
 			(at 40.0685 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11613,7 +12152,7 @@
 			(justify right bottom)
 		)
 		(uuid "f67527a5-0261-45e5-a7c4-4970781d91b0")
-		(property "Classe d'Equipot" "analog"
+		(property "Netclass" "analog"
 			(at 57.8485 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11648,7 +12187,7 @@
 			(justify left bottom)
 		)
 		(uuid "fed8930b-07c6-4a90-813a-8ae54961f5f4")
-		(property "Classe d'Equipot" "LV"
+		(property "Netclass" "LV"
 			(at 135.3185 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11755,9 +12294,89 @@
 			(uuid "d3132b6e-0e05-4046-bc6a-982fad39c6c7")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 71.12 332.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "048fde13-48a6-45c9-a810-b1794df753ce")
+		(property "Reference" "TP7"
+			(at 73.66 329.4379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 72.3899 327.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 76.2 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 71.12 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dee640ed-2c4c-4d64-914c-a9458d0bd139")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -11834,7 +12453,7 @@
 			(uuid "2efb8a00-6da3-4aec-8bfb-0a00d1267f02")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0835")
 					(unit 1)
@@ -11912,7 +12531,7 @@
 			(uuid "d9fd270e-0e84-42b1-a079-1d9351f33a81")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR038")
 					(unit 1)
@@ -12005,7 +12624,7 @@
 			(uuid "845467cf-e6e0-471f-aa37-9c05c522ca39")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U19")
 					(unit 1)
@@ -12015,7 +12634,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 204.47 191.77 0)
+		(at 204.47 193.04 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -12026,7 +12645,7 @@
 		(dnp no)
 		(uuid "085d92c9-e341-417b-8490-ea9405733d6a")
 		(property "Reference" "#PWR075"
-			(at 204.47 198.12 0)
+			(at 204.47 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12037,7 +12656,7 @@
 			)
 		)
 		(property "Value" "PGND"
-			(at 199.136 193.548 0)
+			(at 199.136 194.818 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12047,7 +12666,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.47 191.77 0)
+			(at 204.47 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12058,7 +12677,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 191.77 0)
+			(at 204.47 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12069,7 +12688,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 204.47 191.77 0)
+			(at 204.47 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12083,7 +12702,7 @@
 			(uuid "35f5249b-ccf9-4655-9130-a559f83fb184")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR075")
 					(unit 1)
@@ -12225,7 +12844,7 @@
 			)
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U38")
 					(unit 1)
@@ -12302,9 +12921,89 @@
 			(uuid "702c9096-ee76-40b5-9d7e-53c4006c0e6e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR048")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 58.42 334.01 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ccca92d-c368-4f39-8c7a-3806b30838d0")
+		(property "Reference" "TP4"
+			(at 63.5 334.0099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 63.5 335.2799 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 58.42 339.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 339.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 58.42 334.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "859b4af2-7f39-4b62-a9f9-bfc1b3bc7de2")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -12395,9 +13094,88 @@
 			(uuid "0e6548d7-9068-4995-ad99-725ff1b86795")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 121.92 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0cd5afbc-59d0-43ac-8615-9b2e0144bc06")
+		(property "Reference" "TP16"
+			(at 122.936 189.738 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 123.1899 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 127 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 121.92 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bdadce72-d088-4671-b2d2-3be2480eded3")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP16")
 					(unit 1)
 				)
 			)
@@ -12473,7 +13251,7 @@
 			(uuid "56ea612b-a857-4471-8bfc-15c9c077c5f0")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR080")
 					(unit 1)
@@ -12565,7 +13343,7 @@
 			(uuid "fdc32808-3b56-4dfb-a56e-cbfeb8520b1b")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C36")
 					(unit 1)
@@ -12643,9 +13421,88 @@
 			(uuid "29769eba-270b-4e41-a0d4-35269b2b475a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 114.3 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "100fa5f4-4034-412c-a04a-b5753902b9cb")
+		(property "Reference" "TP17"
+			(at 115.316 240.538 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 115.5699 238.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 119.38 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 114.3 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b5266e56-e86e-4a73-b5ff-a3f926056c25")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP17")
 					(unit 1)
 				)
 			)
@@ -12722,7 +13579,7 @@
 			(uuid "6c8c1e70-bdb4-44d4-9baa-31ee39017d48")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0818")
 					(unit 1)
@@ -12836,7 +13693,7 @@
 			(uuid "e460f410-7467-4f2c-bbdf-ef167babce03")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U24")
 					(unit 1)
@@ -12845,19 +13702,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 215.9 210.82 0)
+		(lib_id "Connector:TestPoint")
+		(at 105.41 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "193a6d16-9507-4b01-a576-9a6b906f9029")
-		(property "Reference" "R29"
-			(at 218.44 209.5499 0)
+		(uuid "115fceb6-989e-4f91-a1e3-9d759cc1bfee")
+		(property "Reference" "TP14"
+			(at 106.426 109.728 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12867,8 +13723,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
-			(at 218.44 212.0899 0)
+		(property "Value" "TestPoint"
+			(at 106.6799 107.95 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12878,8 +13735,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 214.122 210.82 90)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 110.49 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12890,7 +13747,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 210.82 0)
+			(at 110.49 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 105.41 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28c6752b-0cf8-4989-b98f-584f0b609bf0")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 213.36 210.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "193a6d16-9507-4b01-a576-9a6b906f9029")
+		(property "Reference" "R29"
+			(at 215.9 209.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 215.9 212.0899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 211.582 210.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12901,7 +13837,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 215.9 210.82 0)
+			(at 213.36 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12912,7 +13848,7 @@
 			)
 		)
 		(property "LCSC" "C73809"
-			(at 215.9 210.82 0)
+			(at 213.36 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12929,7 +13865,7 @@
 			(uuid "331f168c-4fc8-46ea-8621-a4abb21c7e74")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R29")
 					(unit 1)
@@ -13006,9 +13942,88 @@
 			(uuid "b29a2c70-8453-4778-8130-592f321b6e9a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 213.36 87.63 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b8b83c5-a339-4e4d-bbc0-d261940275ac")
+		(property "Reference" "TP23"
+			(at 212.344 90.932 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 212.0901 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 208.28 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 213.36 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53a818a8-5921-4abd-b2fb-f0b0012ef5a4")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP23")
 					(unit 1)
 				)
 			)
@@ -13084,7 +14099,7 @@
 			(uuid "95e17abb-9870-4e0d-94ce-93fa34883d22")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR040")
 					(unit 1)
@@ -13177,7 +14192,7 @@
 			(uuid "061d04ae-2cbc-4f2d-b961-dff2d4f1cdd5")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C31")
 					(unit 1)
@@ -13254,7 +14269,7 @@
 			(uuid "a06990a5-b47d-483e-8cf2-696637e9e9d4")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR049")
 					(unit 1)
@@ -13346,7 +14361,7 @@
 			(uuid "4d51356a-9b57-4f94-9f69-eaa52591e6a3")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R25")
 					(unit 1)
@@ -13356,7 +14371,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 215.9 222.25 0)
+		(at 105.41 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13364,9 +14379,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "242297cd-cfeb-4a74-b54f-0461f78caaf6")
-		(property "Reference" "#PWR073"
-			(at 215.9 228.6 0)
+		(uuid "222dd381-b335-42be-a72a-a3af3b2add1c")
+		(property "Reference" "#PWR0106"
+			(at 105.41 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13377,7 +14392,7 @@
 			)
 		)
 		(property "Value" "PGND"
-			(at 221.234 224.028 0)
+			(at 105.41 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13387,7 +14402,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 222.25 0)
+			(at 105.41 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13398,7 +14413,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 222.25 0)
+			(at 105.41 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13409,7 +14424,84 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 215.9 222.25 0)
+			(at 105.41 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "99965d84-8155-4066-b990-21545064dc9b")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "#PWR0106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 213.36 222.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "242297cd-cfeb-4a74-b54f-0461f78caaf6")
+		(property "Reference" "#PWR073"
+			(at 213.36 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PGND"
+			(at 218.694 224.028 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 213.36 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13423,9 +14515,88 @@
 			(uuid "c8c81aa4-f54e-4e21-b13f-1c7e2f3fdfe2")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 193.04 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "24349f9b-1a35-4b7a-b280-d9f56d267776")
+		(property "Reference" "TP20"
+			(at 194.056 184.658 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 194.3099 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 198.12 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 193.04 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3321cb1-fc18-4053-b023-c78838a10874")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP20")
 					(unit 1)
 				)
 			)
@@ -13500,9 +14671,88 @@
 			(uuid "9963548b-5822-4d18-8c3c-62b1e5561a0e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 217.17 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "24d20808-6a02-4051-b1a7-7c4c18ec16fb")
+		(property "Reference" "TP24"
+			(at 218.186 84.328 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 218.4399 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 222.25 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 217.17 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48560a43-1c66-4578-9171-8510f672cfd1")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP24")
 					(unit 1)
 				)
 			)
@@ -13592,7 +14842,7 @@
 			(uuid "8dd3d845-0e5e-48de-9433-caa82d68254a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R21")
 					(unit 1)
@@ -13671,7 +14921,7 @@
 			(uuid "12dbc03e-d45a-4c86-9690-900aac45474b")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0826")
 					(unit 1)
@@ -13748,7 +14998,7 @@
 			(uuid "87eaa6ed-ff78-4946-be50-09e38832f1bf")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR047")
 					(unit 1)
@@ -13840,7 +15090,7 @@
 			(uuid "3a6ca477-67d1-4980-96d3-da5fe06eb1bc")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R28")
 					(unit 1)
@@ -13917,9 +15167,88 @@
 			(uuid "1f7ee1d7-6ae3-4383-afe0-01534056d3ed")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 213.36 86.36 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3219fc8b-ff62-4bf4-b823-4ca5a1a17c13")
+		(property "Reference" "#PWR0839"
+			(at 211.582 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 214.884 82.296 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 213.36 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ea1dc8f-c2f8-46a3-a2f0-f881a8989065")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "#PWR0839")
 					(unit 1)
 				)
 			)
@@ -13995,9 +15324,89 @@
 			(uuid "115029d1-6654-4d40-b8af-7b448dbe0ef9")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0824")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 58.42 336.55 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "35982b96-6fb6-46cd-a39a-27d3a5274586")
+		(property "Reference" "TP5"
+			(at 63.5 336.5499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 63.5 337.8199 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 58.42 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 58.42 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bcdb0940-3007-4a26-8620-2fde8030f228")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -14072,7 +15481,7 @@
 			(uuid "d7982c1c-4f1a-4f03-9041-d3551be268b6")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR070")
 					(unit 1)
@@ -14151,7 +15560,7 @@
 			(uuid "2c9f9524-757f-454c-a82e-8bda55e04150")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "H6")
 					(unit 1)
@@ -14229,7 +15638,7 @@
 			(uuid "188365e2-6734-4ece-9147-dff45988d4ff")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR078")
 					(unit 1)
@@ -14306,7 +15715,7 @@
 			(uuid "0133c6c7-a986-4568-a943-66e26b0c875e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR089")
 					(unit 1)
@@ -14383,9 +15792,89 @@
 			(uuid "3f8af6ed-a7f9-4ae0-aa26-11d2c714248d")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 58.42 339.09 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3bef9ff5-6bf8-4f05-bf17-1bebc845730f")
+		(property "Reference" "TP6"
+			(at 63.5 339.0899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 63.5 340.3599 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 58.42 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 58.42 339.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5bb57100-09c5-4e01-8706-a96803868b7a")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -14475,7 +15964,7 @@
 			(uuid "9060c7a9-9bf8-4894-89c0-cc1d67b079c8")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C28")
 					(unit 1)
@@ -14554,7 +16043,7 @@
 			(uuid "f8c78350-0130-4c0a-a433-ccc3190b71b3")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0837")
 					(unit 1)
@@ -14647,9 +16136,88 @@
 			(uuid "94b2739b-7e41-4092-be40-b6764185fcde")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 105.41 102.87 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "46217e75-09c0-4d5f-8533-dce22fc3b161")
+		(property "Reference" "TP13"
+			(at 106.426 106.172 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 104.1401 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 100.33 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 105.41 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb2dc972-e746-4e58-8505-66e52b68dc85")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -14726,7 +16294,7 @@
 			(uuid "13a8af35-d849-4fab-9df9-43df78d36409")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0838")
 					(unit 1)
@@ -14805,9 +16373,245 @@
 			(uuid "6a8288cc-f09b-4554-87ea-42895c016577")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0820")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 193.04 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "490c6cf0-ed8d-49f3-93fd-7e4de3c87e57")
+		(property "Reference" "#PWR0109"
+			(at 193.04 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PGND"
+			(at 193.04 193.294 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 193.04 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4508e125-fd6f-4213-ba86-5dce584d9ea4")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 220.98 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4953b0b1-26aa-4c2d-b650-fa3e3e342b64")
+		(property "Reference" "TP8"
+			(at 223.52 123.6979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 222.2499 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 226.06 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 220.98 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abf4581f-be82-4ea1-88ee-28d870ea3b26")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 220.98 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a729c9c-7117-46ff-85d7-c2873d1fba6f")
+		(property "Reference" "TP11"
+			(at 221.488 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 222.2499 207.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 226.06 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 220.98 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5bd94b38-4f79-4190-8062-8afb9b6b50f4")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -14883,7 +16687,7 @@
 			(uuid "33a2fe46-4b73-4b25-a420-91b92256cde8")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0830")
 					(unit 1)
@@ -14975,7 +16779,7 @@
 			(uuid "e992c775-e399-4e39-99ee-aab336a6e39d")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R27")
 					(unit 1)
@@ -15069,7 +16873,7 @@
 			(uuid "214561ec-6dfc-4485-8359-c7611ea783d8")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R17")
 					(unit 1)
@@ -15145,7 +16949,7 @@
 			)
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "N1")
 					(unit 1)
@@ -15223,7 +17027,7 @@
 			(uuid "783774ab-b8a5-49f1-ac98-6d2108630dca")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR061")
 					(unit 1)
@@ -15301,7 +17105,7 @@
 			(uuid "6b7577c7-f625-4a82-ac0b-9c2088fb89bc")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR058")
 					(unit 1)
@@ -15411,7 +17215,7 @@
 			(uuid "df71ff47-5571-4df9-873f-474d289841ca")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U21")
 					(unit 1)
@@ -15553,7 +17357,7 @@
 			)
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U37")
 					(unit 1)
@@ -15643,7 +17447,7 @@
 			(uuid "a56848b3-6011-4384-97bb-7c35aa823603")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R36")
 					(unit 1)
@@ -15737,7 +17541,7 @@
 			(uuid "928228c2-d032-4de4-bf30-1704406cc036")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U30")
 					(unit 1)
@@ -15814,7 +17618,7 @@
 			(uuid "9ba58fc8-10d7-49a9-8793-7a6b04627831")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR099")
 					(unit 1)
@@ -15906,7 +17710,7 @@
 			(uuid "f8a188cf-af4f-4b30-80d2-912c1fd1674e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R7")
 					(unit 1)
@@ -15983,7 +17787,7 @@
 			(uuid "a156313c-24c8-4dca-8157-3de1add678cb")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR067")
 					(unit 1)
@@ -15993,7 +17797,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 204.47 173.99 0)
+		(at 204.47 175.26 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -16005,7 +17809,7 @@
 		(fields_autoplaced yes)
 		(uuid "57b01f99-4707-4b90-8d54-ab1e2801854f")
 		(property "Reference" "R18"
-			(at 201.93 172.7199 0)
+			(at 201.93 173.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16016,7 +17820,7 @@
 			)
 		)
 		(property "Value" "15K"
-			(at 201.93 175.2599 0)
+			(at 201.93 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16027,7 +17831,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 206.248 173.99 90)
+			(at 206.248 175.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16038,7 +17842,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 173.99 0)
+			(at 204.47 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16049,7 +17853,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 204.47 173.99 0)
+			(at 204.47 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16060,7 +17864,7 @@
 			)
 		)
 		(property "LCSC" "C343944"
-			(at 204.47 173.99 0)
+			(at 204.47 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16077,9 +17881,89 @@
 			(uuid "1dd59ef3-9ae7-4c6f-8bba-e5d135a17f69")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 58.42 326.39 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "59aef0ec-3068-4ecc-b478-7fe9d7a2bda7")
+		(property "Reference" "TP1"
+			(at 63.5 326.3899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 63.5 327.6599 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 58.42 331.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 331.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 58.42 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "25134e53-ed83-4883-b328-122705d8e26a")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -16154,7 +18038,7 @@
 			(uuid "4e1e970b-7d4b-4688-962b-babdb2f252fe")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR096")
 					(unit 1)
@@ -16237,7 +18121,7 @@
 			(uuid "599b916d-43b1-4f47-9b07-1872f7296370")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C8")
 					(unit 1)
@@ -16329,7 +18213,7 @@
 			(uuid "eee0da61-bc12-447d-b43e-869135e84ea3")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R20")
 					(unit 1)
@@ -16422,7 +18306,7 @@
 			(uuid "5ba82177-2256-4f03-baff-cebd601493b8")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C10")
 					(unit 1)
@@ -16500,7 +18384,7 @@
 			(uuid "45d160c1-754f-494b-9590-04e96b03636f")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0829")
 					(unit 1)
@@ -16577,7 +18461,7 @@
 			(uuid "27dc7d72-f61c-4c77-9563-5811da241bf0")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0725")
 					(unit 1)
@@ -16669,7 +18553,7 @@
 			(uuid "9146350e-367b-4535-8c66-2add1cc5ab60")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R30")
 					(unit 1)
@@ -16747,7 +18631,7 @@
 			(uuid "359913cb-ed43-4f5a-b7ce-072b054bfa37")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0831")
 					(unit 1)
@@ -16891,7 +18775,7 @@
 			(uuid "2577f826-04cd-4454-8cf2-8fc6dae8509b")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U17")
 					(unit 1)
@@ -16969,7 +18853,7 @@
 			(uuid "d3e8e481-1b87-49a8-a634-61356b8cbf0d")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR097")
 					(unit 1)
@@ -17061,7 +18945,7 @@
 			(uuid "f20628e2-6d87-4fd6-bc0f-c60e5a28bd4e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R6")
 					(unit 1)
@@ -17164,7 +19048,7 @@
 			(uuid "7539a2b4-9773-420e-8b24-7801729116e8")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "SW1")
 					(unit 1)
@@ -17243,7 +19127,7 @@
 			(uuid "b92e4b44-f164-4a51-9e5b-6713d044e221")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0822")
 					(unit 1)
@@ -17320,7 +19204,7 @@
 			(uuid "2826541b-4fca-4705-b39c-2a44e0983ece")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0727")
 					(unit 1)
@@ -17399,7 +19283,7 @@
 			(uuid "e649acac-f89f-40f3-8cea-f0a4beedc235")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "H7")
 					(unit 1)
@@ -17476,7 +19360,7 @@
 			(uuid "1b1691b1-422e-48c7-a77b-745dc7ead2ad")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "J6")
 					(unit 1)
@@ -17554,7 +19438,7 @@
 			(uuid "7f1eaef2-1be2-4388-9ec3-77166e6abe64")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR041")
 					(unit 1)
@@ -17698,7 +19582,7 @@
 			(uuid "9da8ac9b-6832-4ca4-b54d-6dfb415a4b44")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U33")
 					(unit 1)
@@ -17790,7 +19674,7 @@
 			(uuid "32031a75-aab3-4c83-90f1-1c16c30971fa")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R41")
 					(unit 1)
@@ -17883,7 +19767,7 @@
 			(uuid "ce5c0906-36e4-4858-8cab-7d5cd73d4d96")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R37")
 					(unit 1)
@@ -17986,7 +19870,7 @@
 			(uuid "7120ceb9-08a7-447a-9def-2e0909a51d5e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "SW2")
 					(unit 1)
@@ -18064,7 +19948,7 @@
 			(uuid "7011df54-c547-4b72-8060-93a33ab44b41")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR064")
 					(unit 1)
@@ -18141,7 +20025,7 @@
 			(uuid "d7f35e0a-a2d8-4a83-8c4d-da83a02e5116")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR087")
 					(unit 1)
@@ -18219,7 +20103,7 @@
 			(uuid "42bc7fff-6aca-4587-b203-9497d4efc790")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR063")
 					(unit 1)
@@ -18347,7 +20231,7 @@
 			(uuid "dd4662fa-b55e-4611-98ff-ea57ae7364a5")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "RJ2")
 					(unit 1)
@@ -18440,7 +20324,7 @@
 			(uuid "2dbff211-0e89-4111-bd46-3ae23352bdb3")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U27")
 					(unit 1)
@@ -18533,7 +20417,7 @@
 			(uuid "68ab4d34-c851-46c7-bae5-39b4cd0d4263")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R38")
 					(unit 1)
@@ -18612,7 +20496,7 @@
 			(uuid "41b91312-956f-4461-b0c8-de5b741551b5")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "H5")
 					(unit 1)
@@ -18690,7 +20574,7 @@
 			(uuid "8fe65cc2-3462-4460-8ed5-8db53c484f67")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR060")
 					(unit 1)
@@ -18767,7 +20651,7 @@
 			(uuid "b0838f65-efda-469e-8d50-eba20940375e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0100")
 					(unit 1)
@@ -18844,7 +20728,7 @@
 			(uuid "548ab65b-fd0b-4264-944b-644d05e431be")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR085")
 					(unit 1)
@@ -18922,7 +20806,7 @@
 			(uuid "53fc95d0-5d7d-4e03-a14b-3e28ce95be62")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0101")
 					(unit 1)
@@ -19001,7 +20885,7 @@
 			(uuid "0a9876df-c8af-45e0-8f30-9e50557851a8")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "H8")
 					(unit 1)
@@ -19135,7 +21019,7 @@
 			(uuid "7bc976ef-f670-4135-ba5f-d5a5e9c4589b")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U23")
 					(unit 1)
@@ -19283,7 +21167,7 @@
 			(uuid "6203abbd-79e0-43fc-9dcf-378e84e74515")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U14")
 					(unit 1)
@@ -19366,7 +21250,7 @@
 			(uuid "6c4e7c47-8c8e-40ed-802d-c7ebfa2a8fb6")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C9")
 					(unit 1)
@@ -19443,7 +21327,7 @@
 			(uuid "efc9ac57-edd8-475e-a6f6-607e5995f3d4")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR057")
 					(unit 1)
@@ -19535,9 +21419,167 @@
 			(uuid "1cf22f9b-0f39-4a18-9722-92f9754394ac")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 193.04 262.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "874b90e8-46d9-4123-bac0-0fbe28c253ed")
+		(property "Reference" "TP21"
+			(at 194.056 259.588 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 194.3099 257.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 198.12 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 193.04 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "845dd4e1-6e6c-478a-9025-62af796ed6b9")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 193.04 270.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "876b8929-0a97-4af0-a7d6-243826f65025")
+		(property "Reference" "TP22"
+			(at 194.056 267.208 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 194.3099 265.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 198.12 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 193.04 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f43eeac7-3736-4fb0-93ba-c169be5f3053")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP22")
 					(unit 1)
 				)
 			)
@@ -19645,9 +21687,86 @@
 			(uuid "ea619c2a-2cd5-4515-87d0-dc95d43743de")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 217.17 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "895bd68e-8718-49f4-8c2c-8047c29d48d7")
+		(property "Reference" "#PWR0111"
+			(at 217.17 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PGND"
+			(at 217.17 92.964 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 217.17 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 217.17 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1d6cf64-a602-4322-87ab-8bb30989b27f")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -19793,7 +21912,7 @@
 			(uuid "fad763f9-070f-4309-bb81-0eee9a70d49c")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U15")
 					(unit 1)
@@ -19921,7 +22040,7 @@
 			(uuid "7241a76e-d3e9-423e-b0ec-e093b60caf2e")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "RJ1")
 					(unit 1)
@@ -20014,7 +22133,7 @@
 			(uuid "d27d4648-2c48-47b7-b63d-8a5af198bee9")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C34")
 					(unit 1)
@@ -20093,7 +22212,7 @@
 			(uuid "a9dba4ed-720d-4310-abed-2ba76fa200c7")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0816")
 					(unit 1)
@@ -20190,7 +22309,7 @@
 			(uuid "8881d4f7-28a2-419d-b19c-ef6170edce66")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "J9")
 					(unit 1)
@@ -20282,7 +22401,7 @@
 			(uuid "9cc2c0fb-92d4-4e95-b595-9a8fa4641679")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R15")
 					(unit 1)
@@ -20444,7 +22563,7 @@
 			(uuid "57a20f2e-c1be-4ab3-a446-ce547c7e0fb5")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U18")
 					(unit 1)
@@ -20521,7 +22640,7 @@
 			(uuid "2c196ab5-9207-4fc5-ae3a-f0757daf28d2")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR093")
 					(unit 1)
@@ -20613,7 +22732,7 @@
 			(uuid "c637d69b-f4d3-4438-92a2-897d317dbfa0")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R14")
 					(unit 1)
@@ -20690,7 +22809,7 @@
 			(uuid "8d78c79b-a57e-46a2-aa6b-97d575d68e5f")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR072")
 					(unit 1)
@@ -20768,7 +22887,7 @@
 			(uuid "32745235-5d0d-4da5-915b-4491381cb16c")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR086")
 					(unit 1)
@@ -20846,7 +22965,7 @@
 			(uuid "c9bd322e-310f-45b4-b043-4ed504ab7c77")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR065")
 					(unit 1)
@@ -20939,7 +23058,7 @@
 			(uuid "9f74828e-dead-4a91-9652-cafcfbe1dd8d")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R23")
 					(unit 1)
@@ -21016,7 +23135,7 @@
 			(uuid "cc7304ee-4e06-4fa4-9017-2ed883f84011")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "J5")
 					(unit 1)
@@ -21093,7 +23212,7 @@
 			(uuid "b1cda05e-a481-4c55-9488-438b1a6fac27")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR088")
 					(unit 1)
@@ -21170,7 +23289,7 @@
 			(uuid "42f60061-e552-4aad-8810-37545381ec0b")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR034")
 					(unit 1)
@@ -21263,7 +23382,7 @@
 			(uuid "5439d610-29d6-4bae-83be-270a4683354a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C32")
 					(unit 1)
@@ -21294,7 +23413,7 @@
 			)
 		)
 		(property "Value" "PGND"
-			(at 105.664 112.268 0)
+			(at 100.33 114.554 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21340,7 +23459,7 @@
 			(uuid "a2438185-7789-4a93-9ddc-073ec949e1d1")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR090")
 					(unit 1)
@@ -21418,7 +23537,7 @@
 			(uuid "cc66b8f8-af4a-4fb0-b07f-3e7c8024f698")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0825")
 					(unit 1)
@@ -21562,7 +23681,7 @@
 			(uuid "7fbb4858-6ce9-4e01-b745-87e59673e189")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U32")
 					(unit 1)
@@ -21652,7 +23771,7 @@
 			(uuid "05687f68-a6c5-4b4b-9337-992d80ecd246")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R39")
 					(unit 1)
@@ -21744,9 +23863,88 @@
 			(uuid "d0ae1b64-954d-45fd-a00e-b6da0a0f99ce")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 114.3 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a65cfb42-e398-45cf-893b-bb3561a97f92")
+		(property "Reference" "TP15"
+			(at 115.316 189.738 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 115.5699 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 119.38 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 114.3 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "21532c60-2c71-4c23-a3f5-bba2b84d6c97")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP15")
 					(unit 1)
 				)
 			)
@@ -21836,7 +24034,7 @@
 			(uuid "13ca8186-be00-4c6f-afd3-d1487b69568b")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C38")
 					(unit 1)
@@ -21846,7 +24044,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 204.47 186.69 0)
+		(at 204.47 187.96 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -21858,7 +24056,7 @@
 		(fields_autoplaced yes)
 		(uuid "aaae1e0a-9bc3-4c60-8e09-b478b848ef74")
 		(property "Reference" "R19"
-			(at 201.93 185.4199 0)
+			(at 201.93 186.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21869,7 +24067,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 201.93 187.9599 0)
+			(at 201.93 189.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21880,7 +24078,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 206.248 186.69 90)
+			(at 206.248 187.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21891,7 +24089,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 186.69 0)
+			(at 204.47 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21902,7 +24100,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 204.47 186.69 0)
+			(at 204.47 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21913,7 +24111,7 @@
 			)
 		)
 		(property "LCSC" "C73809"
-			(at 204.47 186.69 0)
+			(at 204.47 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21930,7 +24128,7 @@
 			(uuid "a453c5df-271a-4114-8f83-4800de62d050")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R19")
 					(unit 1)
@@ -22020,7 +24218,7 @@
 			(uuid "db1e0e51-936a-4bbe-90f6-6ef76f7821f4")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R33")
 					(unit 1)
@@ -22134,7 +24332,7 @@
 			(uuid "20020640-f18a-49b7-a929-59831a53b2c3")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U25")
 					(unit 1)
@@ -22228,9 +24426,88 @@
 			(uuid "e629d572-341b-4f63-adee-2d61f440c3ed")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 193.04 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "afd33447-c0e7-4d2a-947b-4ce71d9bc2cc")
+		(property "Reference" "TP19"
+			(at 194.056 177.038 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 194.3099 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 198.12 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 193.04 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64199a52-61e0-488b-b811-e6fc2bee0f33")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP19")
 					(unit 1)
 				)
 			)
@@ -22306,7 +24583,7 @@
 			(uuid "952a9d06-ca88-46af-ae08-e1394edd98f6")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR051")
 					(unit 1)
@@ -22398,9 +24675,86 @@
 			(uuid "48133ec4-2281-4ed3-848d-782dd5141875")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 220.98 213.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b20135f4-fd58-45af-ab35-854e7f8d6e35")
+		(property "Reference" "#PWR0105"
+			(at 220.98 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PGND"
+			(at 220.726 217.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 220.98 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 220.98 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f039cebf-d9d9-4f56-9b03-4b3b1167b9ef")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -22476,7 +24830,7 @@
 			(uuid "05ed756c-6a39-43b5-8b1a-d7285be5c43a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR077")
 					(unit 1)
@@ -22553,7 +24907,7 @@
 			(uuid "acd3a7ea-dad5-4343-8d62-7e8f357b7a82")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0102")
 					(unit 1)
@@ -22643,7 +24997,7 @@
 			(uuid "5ff30c5b-4fa4-4e57-ac4b-1134345a29b6")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R32")
 					(unit 1)
@@ -22721,7 +25075,7 @@
 			(uuid "aa6c4104-e745-460a-b672-428ce88397d0")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0832")
 					(unit 1)
@@ -22798,7 +25152,7 @@
 			(uuid "4f6022ff-68dc-480d-9456-54338c8f85bc")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR092")
 					(unit 1)
@@ -22875,7 +25229,7 @@
 			(uuid "7b2074cd-21b5-4d11-ad71-bf1f56602739")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR054")
 					(unit 1)
@@ -23009,7 +25363,7 @@
 			(uuid "41761ae7-c9ae-4fb1-9118-4cfe7218fc4f")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U26")
 					(unit 1)
@@ -23087,9 +25441,86 @@
 			(uuid "03109e92-3ae7-47b8-8adb-4aced49f202a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 193.04 271.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b7d1a2f9-e090-4a68-a800-1817974a555f")
+		(property "Reference" "#PWR0110"
+			(at 193.04 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PGND"
+			(at 193.04 275.844 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 193.04 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "244bd6c3-0660-4b58-aa53-007b9fe8a4f7")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -23180,7 +25611,7 @@
 			(uuid "e076eba6-5de8-44e4-9de3-c699123b3d77")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U29")
 					(unit 1)
@@ -23258,9 +25689,86 @@
 			(uuid "c2d4ad32-8565-4d33-a92c-80c01962c781")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR098")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 220.98 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b9de21f5-45a9-41a9-9418-604bc2037754")
+		(property "Reference" "#PWR0104"
+			(at 220.98 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PGND"
+			(at 220.726 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 220.98 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 220.98 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2115a3ed-65d4-406a-9fe7-ac96160fd617")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -23337,7 +25845,7 @@
 			(uuid "e9b86931-7be1-416b-89a0-49e20d109c13")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0821")
 					(unit 1)
@@ -23430,9 +25938,86 @@
 			(uuid "2b774dc2-0007-455d-b21b-24c3fa0ee326")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bd65943c-2e43-4d01-b319-20327de14783")
+		(property "Reference" "#PWR0108"
+			(at 121.92 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PGND"
+			(at 121.92 249.174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.92 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "59793c5a-8bd5-440a-8324-6b10db52eb8d")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -23524,9 +26109,86 @@
 			(uuid "09c6ede6-2059-44f6-b981-a5cfbb8bf486")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 194.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca2d86f8-962c-4991-bccf-867b4df6de76")
+		(property "Reference" "#PWR0107"
+			(at 121.92 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PGND"
+			(at 121.92 198.374 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.92 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f32959e1-02aa-40dd-b2f7-0edffff9ffef")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -23670,7 +26332,7 @@
 			(uuid "135d4bb1-6530-4e19-8d22-c2ff7ea9dd86")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U16")
 					(unit 1)
@@ -23749,7 +26411,7 @@
 			(uuid "ce3eeac8-4712-4a16-b084-1c0a7b47dae6")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0819")
 					(unit 1)
@@ -23911,7 +26573,7 @@
 			(uuid "34826d2c-4e5f-4a7a-9c8f-9e5d47070cc8")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U34")
 					(unit 1)
@@ -24005,7 +26667,7 @@
 			(uuid "69ab38eb-8319-43d6-95e2-02beec8fed53")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U22")
 					(unit 1)
@@ -24083,9 +26745,86 @@
 			(uuid "1101c4ed-1540-4298-b514-12e2c73574a4")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 71.12 334.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cfe738cb-3aaa-4cf8-9e06-604880442d57")
+		(property "Reference" "#PWR0103"
+			(at 71.12 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DGND"
+			(at 71.12 337.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 334.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 334.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 71.12 334.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eaac84a0-9d30-4a32-9fff-218467b54d57")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -24160,7 +26899,7 @@
 			(uuid "f688db7b-822e-45be-9e7c-a297a5f42459")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR069")
 					(unit 1)
@@ -24239,9 +26978,89 @@
 			(uuid "e0530d78-a61a-4c64-9884-9b1ccf70e98f")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0823")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 58.42 331.47 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d26521e1-b823-419b-8647-7568e8d4dee6")
+		(property "Reference" "TP3"
+			(at 63.5 331.4699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 63.5 332.7399 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 58.42 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 58.42 331.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c980d08-f425-4523-9dad-88def2641d4f")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -24316,7 +27135,7 @@
 			(uuid "a9d14e58-b871-4bd0-af43-0c82d21ddff1")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR062")
 					(unit 1)
@@ -24395,7 +27214,7 @@
 			(uuid "6b51e834-204c-4b13-a6a8-b3ddb146c350")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0828")
 					(unit 1)
@@ -24488,7 +27307,7 @@
 			(uuid "e5897440-0c89-4f73-b5cf-661d63530e62")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C26")
 					(unit 1)
@@ -24580,7 +27399,7 @@
 			(uuid "d3ec6517-69c2-46a9-a717-135d0864908a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R10")
 					(unit 1)
@@ -24767,7 +27586,7 @@
 			(uuid "29c2ff26-7e52-4461-b96a-4c8bc59e2103")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "U31")
 					(unit 1)
@@ -24860,7 +27679,7 @@
 			(uuid "adb1f051-7a4d-4e97-9c75-6e06bb00bf4a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C25")
 					(unit 1)
@@ -24937,7 +27756,7 @@
 			(uuid "353d1020-6f9c-4359-ad0d-b3a27c6c5727")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0728")
 					(unit 1)
@@ -25015,9 +27834,88 @@
 			(uuid "6cb17b0a-1355-408c-b7d3-c9c01d0c6012")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 105.41 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e0ab4e92-4e7e-4e3b-a242-4a49d0a8fe6c")
+		(property "Reference" "TP12"
+			(at 106.426 94.488 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 106.6799 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 110.49 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 105.41 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b067135-9848-43ac-9129-087eeb3a87c0")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -25092,7 +27990,7 @@
 			(uuid "7554e849-d513-4e4b-8875-5d2281005d52")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "J10")
 					(unit 1)
@@ -25169,7 +28067,7 @@
 			(uuid "8687adc3-7f3c-49c6-908d-8e218f63a885")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR074")
 					(unit 1)
@@ -25248,9 +28146,89 @@
 			(uuid "b6e53b25-11ed-4f2a-ac99-8879f9bd6276")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0834")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 58.42 328.93 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e455e4a6-5070-4201-8449-f63e0f5b58b7")
+		(property "Reference" "TP2"
+			(at 63.5 328.9299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 63.5 330.1999 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 58.42 334.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 334.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 58.42 328.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "119c565f-edba-477d-8057-18da722da1ef")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -25325,7 +28303,7 @@
 			(uuid "ff60b1d6-f632-42dd-b327-417da3c961fd")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "J4")
 					(unit 1)
@@ -25417,7 +28395,7 @@
 			(uuid "05685f71-a8c1-44fa-b10e-fe91a37a9362")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R40")
 					(unit 1)
@@ -25496,7 +28474,7 @@
 			(uuid "4db9e10c-961d-4bce-8d28-2f856677c03f")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0827")
 					(unit 1)
@@ -25573,7 +28551,7 @@
 			(uuid "7095a05b-cb07-47d5-a5af-637d01c4c158")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR066")
 					(unit 1)
@@ -25650,7 +28628,7 @@
 			(uuid "48480a26-e5cd-442d-9dfc-12786d9e659a")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0726")
 					(unit 1)
@@ -25729,7 +28707,7 @@
 			(uuid "9626349b-5c8f-48d2-a486-3bd1e5d32193")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0833")
 					(unit 1)
@@ -25807,7 +28785,7 @@
 			(uuid "e2198be9-8e4b-4f3b-b53e-930686596694")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR079")
 					(unit 1)
@@ -25885,9 +28863,89 @@
 			(uuid "ae3e2571-7517-424a-a7d4-c2d41385c175")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR0817")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 220.98 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ef416fb8-23f7-4ff3-bc88-977f77e57bb8")
+		(property "Reference" "TP9"
+			(at 223.52 131.3179 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 222.2499 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 226.06 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 220.98 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e64c2ea-2aa6-4223-b5c0-1371ed503179")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -25978,7 +29036,7 @@
 			(uuid "225c2427-087a-42c7-abb5-c03cca340584")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "C30")
 					(unit 1)
@@ -26070,9 +29128,167 @@
 			(uuid "74084ecb-62db-4e28-a934-3fe648db06db")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 121.92 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f25eb2f7-d378-405d-bb80-b88f54499bc5")
+		(property "Reference" "TP18"
+			(at 122.936 240.538 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 123.1899 238.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 127 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 121.92 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78923208-ee78-4cb3-8473-446ff8672ecb")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 220.98 204.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f2e7e1ac-a5ef-4082-898f-b0c8bfb218e0")
+		(property "Reference" "TP10"
+			(at 221.234 202.946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 222.2499 199.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 226.06 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 220.98 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7960591a-5a1f-4b94-b302-3e9fdfe8e1e5")
+		)
+		(instances
+			(project "Dual_Half_Bridge_Board_FR4_meas"
+				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -26147,7 +29363,7 @@
 			(uuid "2674135c-94d5-413d-85b0-b97c76a70b44")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR052")
 					(unit 1)
@@ -26224,7 +29440,7 @@
 			(uuid "40a020e8-be7a-46d3-a7c9-52b4ded25603")
 		)
 		(instances
-			(project "Dual_Half_Bridge_Board"
+			(project "Dual_Half_Bridge_Board_FR4_meas"
 				(path "/54da868b-1c35-4bf3-8139-b819fd52e26e/ca0f14ec-e3bb-4212-a007-5f5c45681f68"
 					(reference "#PWR053")
 					(unit 1)
